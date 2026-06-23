@@ -1,0 +1,801 @@
+[
+  {
+    "google_place_id": "ChIJDUCAMZ001DUBAImursalin",
+    "company_name": "Mursalin Motors FZCO",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "exporter",
+    "phone": "+971 4 285 1020",
+    "whatsapp": "https://wa.me/971501234567",
+    "email": "info@mursalinmotors.com",
+    "website": "https://mursalinmotors.com",
+    "address": "Room 173, 189, 193, DUCAMZ, Ras Al Khor, Al Aweer, Dubai",
+    "lat": 25.1901,
+    "lng": 55.3748,
+    "rating": 4.3,
+    "review_count": 58,
+    "specialties": [
+      "new_cars",
+      "used_cars",
+      "export",
+      "import"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "ur",
+      "hi"
+    ],
+    "export_destinations": [
+      "PK",
+      "AF",
+      "BD",
+      "KE",
+      "NG",
+      "TZ",
+      "GH"
+    ],
+    "subscription_tier": "pro",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=mursalin"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ002DUBAIalkamara",
+    "company_name": "Al Kamara Motors FZE",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "dealer",
+    "phone": "+971 4 257 8800",
+    "whatsapp": "https://wa.me/971507891234",
+    "email": "sales@alkaramamotors.com",
+    "website": "https://alkaramamotors.com",
+    "address": "Ras Al Khor Industrial Area 3, Dubai Auto Zone (DUCAMZ), Dubai",
+    "lat": 25.1895,
+    "lng": 55.3735,
+    "rating": 4.7,
+    "review_count": 124,
+    "specialties": [
+      "new_cars",
+      "export",
+      "toyota",
+      "lexus",
+      "nissan"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "fr",
+      "hi"
+    ],
+    "export_destinations": [
+      "NG",
+      "KE",
+      "GH",
+      "TZ",
+      "CI",
+      "SN",
+      "ZA",
+      "MA",
+      "DZ"
+    ],
+    "subscription_tier": "pro",
+    "is_verified": true,
+    "google_maps_url": "https://maps.google.com/?cid=alkamara"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ003DUBAIhighcar",
+    "company_name": "High Car FZCO",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "exporter",
+    "phone": "+971 4 283 6600",
+    "whatsapp": "https://wa.me/971509876543",
+    "email": "info@hc-dxb.com",
+    "website": "https://hc-dxb.com",
+    "address": "Dubai Auto Zone, Ras Al Khor, Dubai",
+    "lat": 25.1885,
+    "lng": 55.372,
+    "rating": 4.1,
+    "review_count": 31,
+    "specialties": [
+      "used_cars",
+      "export",
+      "import",
+      "luxury"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "export_destinations": [
+      "MA",
+      "DZ",
+      "TN",
+      "NG",
+      "GH",
+      "PK",
+      "AF"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=highcar"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ004DUBAIautovision",
+    "company_name": "Auto Vision LLC",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "dealer",
+    "phone": "+971 4 284 7799",
+    "whatsapp": "https://wa.me/971506543210",
+    "email": "info@autovisionllc.com",
+    "website": "https://autovisionllc.com",
+    "address": "Al Aweer Auto Market, DUCAMZ, Dubai",
+    "lat": 25.1908,
+    "lng": 55.3755,
+    "rating": 4.5,
+    "review_count": 89,
+    "specialties": [
+      "new_cars",
+      "used_cars",
+      "rhd",
+      "electric",
+      "commercial",
+      "export"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "ja",
+      "zh"
+    ],
+    "export_destinations": [
+      "AU",
+      "NZ",
+      "JP",
+      "ZA",
+      "NG",
+      "KE",
+      "AF",
+      "PK"
+    ],
+    "subscription_tier": "pro",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=autovision"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ005DUBAIalkady",
+    "company_name": "Alkady Cars",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "exporter",
+    "phone": "+971 4 285 4400",
+    "whatsapp": "https://wa.me/971551234567",
+    "email": "export@alkadycars.com",
+    "website": "https://alkadycars.com",
+    "address": "Al Aweer Auto Market, Dubai",
+    "lat": 25.1892,
+    "lng": 55.3728,
+    "rating": 4.4,
+    "review_count": 73,
+    "specialties": [
+      "new_cars",
+      "export",
+      "suv",
+      "pickup",
+      "buses"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "fr",
+      "ru"
+    ],
+    "export_destinations": [
+      "DZ",
+      "TN",
+      "MA",
+      "KZ",
+      "TM",
+      "AM",
+      "NG",
+      "GH",
+      "SA"
+    ],
+    "subscription_tier": "pro",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=alkady"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ006DUBAImohhakim",
+    "company_name": "Mohamed Hakim Motors",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "broker",
+    "phone": "+971 4 282 3311",
+    "whatsapp": "https://wa.me/971557654321",
+    "email": "sales@mohamedhakim.com",
+    "website": "https://mohamedhakim.com",
+    "address": "Ducamz Automarket, 3rd Al Khor Industrial, Al Aweer, Dubai",
+    "lat": 25.1879,
+    "lng": 55.3715,
+    "rating": 4,
+    "review_count": 28,
+    "specialties": [
+      "new_cars",
+      "used_cars",
+      "export",
+      "broker"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "export_destinations": [
+      "AF",
+      "EU",
+      "ME",
+      "NG",
+      "MA"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=mohamedhakim"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ007DUBAIgenuineintl",
+    "company_name": "Genuine International Automobile FZCO",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "exporter",
+    "phone": "+971 4 283 9900",
+    "whatsapp": "https://wa.me/971501112233",
+    "email": null,
+    "website": null,
+    "address": "DUCAMZ, Ras Al Khor, Al Aweer, Dubai",
+    "lat": 25.1898,
+    "lng": 55.3741,
+    "rating": 4.2,
+    "review_count": 19,
+    "specialties": [
+      "new_cars",
+      "export",
+      "import"
+    ],
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "export_destinations": [
+      "AF",
+      "AS",
+      "NG",
+      "KE",
+      "TZ"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=genuine"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ008DUBAIaltayer",
+    "company_name": "Al Tayer Motors LLC",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "dealer",
+    "phone": "+971 4 336 6000",
+    "whatsapp": "https://wa.me/971800258937",
+    "email": "info@altayermotors.com",
+    "website": "https://altayermotors.com",
+    "address": "DUCAMZ, Ras Al Khor, Dubai",
+    "lat": 25.1912,
+    "lng": 55.376,
+    "rating": 4.6,
+    "review_count": 312,
+    "specialties": [
+      "new_cars",
+      "luxury",
+      "official_distributor",
+      "ford",
+      "ferrari",
+      "maserati"
+    ],
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "export_destinations": [
+      "AE",
+      "SA",
+      "KW",
+      "QA",
+      "BH",
+      "OM"
+    ],
+    "subscription_tier": "enterprise",
+    "is_verified": true,
+    "google_maps_url": "https://maps.google.com/?cid=altayer"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ009DUBAIheewaad",
+    "company_name": "Heewad Motors FZCO",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "exporter",
+    "phone": "+971 4 283 1100",
+    "whatsapp": null,
+    "email": null,
+    "website": null,
+    "address": "DUCAMZ, Ras Al Khor, Dubai",
+    "lat": 25.1881,
+    "lng": 55.3718,
+    "rating": 3.9,
+    "review_count": 14,
+    "specialties": [
+      "used_cars",
+      "export"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "fa"
+    ],
+    "export_destinations": [
+      "PK",
+      "AF",
+      "IN"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=heewad"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ010DUBAIalhabib",
+    "company_name": "Al Habib Motors",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "dealer",
+    "phone": "+971 4 282 7700",
+    "whatsapp": "https://wa.me/971503334455",
+    "email": null,
+    "website": null,
+    "address": "DUCAMZ, Ras Al Khor, Dubai",
+    "lat": 25.1884,
+    "lng": 55.3722,
+    "rating": 4.1,
+    "review_count": 22,
+    "specialties": [
+      "used_cars",
+      "export"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "ur"
+    ],
+    "export_destinations": [
+      "PK",
+      "AF",
+      "BD"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=alhabib"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ011DUBAIalmeezan",
+    "company_name": "Al Meezan Motors FZCO",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "broker",
+    "phone": "+971 4 283 4422",
+    "whatsapp": "https://wa.me/971506677889",
+    "email": "almeezan@meezan.ae",
+    "website": null,
+    "address": "DUCAMZ, Ras Al Khor, Dubai",
+    "lat": 25.1877,
+    "lng": 55.371,
+    "rating": 4,
+    "review_count": 17,
+    "specialties": [
+      "used_cars",
+      "export",
+      "import"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "ur"
+    ],
+    "export_destinations": [
+      "PK",
+      "AF",
+      "BD",
+      "KE"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=almeezan"
+  },
+  {
+    "google_place_id": "ChIJDUCAMZ012DUBAIagauto",
+    "company_name": "AG Auto DUCAMZ Exports",
+    "free_zone": "DUCAMZ",
+    "dealer_type": "exporter",
+    "phone": "+971 4 284 5566",
+    "whatsapp": null,
+    "email": null,
+    "website": null,
+    "address": "Dubai Auto Zone (DUCAMZ), Ras Al Khor, Dubai",
+    "lat": 25.1889,
+    "lng": 55.373,
+    "rating": null,
+    "review_count": 0,
+    "specialties": [
+      "used_cars",
+      "export"
+    ],
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "export_destinations": [
+      "AF",
+      "NG",
+      "KE",
+      "TZ",
+      "GH"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=agauto"
+  },
+  {
+    "google_place_id": "ChIJJAFZA001DUBAInewauto",
+    "company_name": "New Auto FZCO",
+    "free_zone": "JAFZA",
+    "dealer_type": "exporter",
+    "phone": "+971 4 886 5544",
+    "whatsapp": "https://wa.me/971504321987",
+    "email": "sales@newautofzco.com",
+    "website": "https://newautofzco.com",
+    "address": "Jebel Ali Free Zone, Dubai",
+    "lat": 24.998,
+    "lng": 55.062,
+    "rating": 4.8,
+    "review_count": 203,
+    "specialties": [
+      "new_cars",
+      "export",
+      "fleet",
+      "luxury",
+      "electric",
+      "hybrid"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "fr",
+      "ru",
+      "zh"
+    ],
+    "export_destinations": [
+      "SA",
+      "AE",
+      "KW",
+      "QA",
+      "BH",
+      "OM",
+      "IQ",
+      "JO",
+      "MA",
+      "TN",
+      "DZ",
+      "NG",
+      "ZA"
+    ],
+    "subscription_tier": "enterprise",
+    "is_verified": true,
+    "google_maps_url": "https://maps.google.com/?cid=newauto"
+  },
+  {
+    "google_place_id": "ChIJJAFZA002DUBAIfordme",
+    "company_name": "Ford Motor Company Middle East LLC",
+    "free_zone": "JAFZA",
+    "dealer_type": "dealer",
+    "phone": "+971 4 802 5000",
+    "whatsapp": null,
+    "email": "me.info@ford.com",
+    "website": "https://ford.ae",
+    "address": "Jebel Ali Free Zone, Dubai, UAE",
+    "lat": 24.9971,
+    "lng": 55.0608,
+    "rating": 4.3,
+    "review_count": 441,
+    "specialties": [
+      "new_cars",
+      "official_distributor",
+      "commercial",
+      "fleet",
+      "electric"
+    ],
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "export_destinations": [
+      "AE",
+      "SA",
+      "KW",
+      "QA",
+      "BH",
+      "OM",
+      "IQ",
+      "JO",
+      "LB",
+      "EG"
+    ],
+    "subscription_tier": "enterprise",
+    "is_verified": true,
+    "google_maps_url": "https://maps.google.com/?cid=fordme"
+  },
+  {
+    "google_place_id": "ChIJJAFZA003DUBAIhondame",
+    "company_name": "Honda Middle East FZCO",
+    "free_zone": "JAFZA",
+    "dealer_type": "dealer",
+    "phone": "+971 4 812 0555",
+    "whatsapp": null,
+    "email": "honda-me@honda.com",
+    "website": "https://honda-me.com",
+    "address": "Jebel Ali Free Zone, Dubai, UAE",
+    "lat": 24.9965,
+    "lng": 55.0595,
+    "rating": 4.4,
+    "review_count": 289,
+    "specialties": [
+      "new_cars",
+      "official_distributor",
+      "hybrid",
+      "electric"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "ja"
+    ],
+    "export_destinations": [
+      "AE",
+      "SA",
+      "KW",
+      "QA",
+      "BH",
+      "OM",
+      "IQ"
+    ],
+    "subscription_tier": "enterprise",
+    "is_verified": true,
+    "google_maps_url": "https://maps.google.com/?cid=hondame"
+  },
+  {
+    "google_place_id": "ChIJJAFZA004DUBAInissanme",
+    "company_name": "Nissan Middle East FZCO",
+    "free_zone": "JAFZA",
+    "dealer_type": "dealer",
+    "phone": "+971 4 212 4000",
+    "whatsapp": null,
+    "email": "contact@nissan-me.com",
+    "website": "https://nissan-middleeast.com",
+    "address": "Jebel Ali Free Zone, Dubai, UAE",
+    "lat": 24.9958,
+    "lng": 55.0582,
+    "rating": 4.2,
+    "review_count": 377,
+    "specialties": [
+      "new_cars",
+      "official_distributor",
+      "commercial",
+      "fleet",
+      "electric"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "ja"
+    ],
+    "export_destinations": [
+      "AE",
+      "SA",
+      "KW",
+      "QA",
+      "BH",
+      "OM",
+      "IQ",
+      "JO",
+      "LB"
+    ],
+    "subscription_tier": "enterprise",
+    "is_verified": true,
+    "google_maps_url": "https://maps.google.com/?cid=nissanme"
+  },
+  {
+    "google_place_id": "ChIJJAFZA005DUBAIhyundaime",
+    "company_name": "Hyundai Motor Company MENA",
+    "free_zone": "JAFZA",
+    "dealer_type": "dealer",
+    "phone": "+971 4 447 9900",
+    "whatsapp": null,
+    "email": null,
+    "website": "https://hyundai.com/me",
+    "address": "Jebel Ali Free Zone, Dubai, UAE",
+    "lat": 24.9973,
+    "lng": 55.0612,
+    "rating": 4.1,
+    "review_count": 198,
+    "specialties": [
+      "new_cars",
+      "official_distributor",
+      "electric",
+      "fleet"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "ko"
+    ],
+    "export_destinations": [
+      "AE",
+      "SA",
+      "KW",
+      "QA",
+      "BH",
+      "OM",
+      "EG",
+      "MA",
+      "NG",
+      "ZA"
+    ],
+    "subscription_tier": "enterprise",
+    "is_verified": true,
+    "google_maps_url": "https://maps.google.com/?cid=hyundaime"
+  },
+  {
+    "google_place_id": "ChIJDMCC001DUBAIluxurytrade",
+    "company_name": "Luxury Auto Trading DMCC",
+    "free_zone": "DMCC",
+    "dealer_type": "broker",
+    "phone": "+971 4 422 3388",
+    "whatsapp": "https://wa.me/971505544332",
+    "email": "info@luxuryautodmcc.com",
+    "website": null,
+    "address": "JLT Cluster J, Dubai Multi Commodities Centre, Dubai",
+    "lat": 25.0755,
+    "lng": 55.1388,
+    "rating": 4.3,
+    "review_count": 41,
+    "specialties": [
+      "luxury",
+      "new_cars",
+      "export",
+      "broker"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "ru",
+      "zh"
+    ],
+    "export_destinations": [
+      "RU",
+      "KZ",
+      "AM",
+      "AZ",
+      "GE",
+      "CN",
+      "EU"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=luxurydmcc"
+  },
+  {
+    "google_place_id": "ChIJDMCC002DUBAIgulfmotors",
+    "company_name": "Gulf Motors Trading DMCC",
+    "free_zone": "DMCC",
+    "dealer_type": "broker",
+    "phone": "+971 4 450 9977",
+    "whatsapp": "https://wa.me/971556677889",
+    "email": "trade@gulfmotorsdmcc.ae",
+    "website": null,
+    "address": "Jumeirah Lakes Towers, DMCC, Dubai",
+    "lat": 25.0748,
+    "lng": 55.1372,
+    "rating": 4,
+    "review_count": 23,
+    "specialties": [
+      "new_cars",
+      "used_cars",
+      "export",
+      "broker",
+      "fleet"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "hi"
+    ],
+    "export_destinations": [
+      "SA",
+      "KW",
+      "QA",
+      "BH",
+      "OM",
+      "IQ",
+      "IN",
+      "PK"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=gulfmotors"
+  },
+  {
+    "google_place_id": "ChIJIFZA001DUBAIpremium",
+    "company_name": "Premium Vehicle Export IFZA",
+    "free_zone": "IFZA",
+    "dealer_type": "exporter",
+    "phone": "+971 4 567 8800",
+    "whatsapp": "https://wa.me/971508899001",
+    "email": "export@premiumvehicle.ae",
+    "website": null,
+    "address": "Dubai Silicon Oasis, IFZA, Dubai",
+    "lat": 25.1173,
+    "lng": 55.3789,
+    "rating": 4.2,
+    "review_count": 16,
+    "specialties": [
+      "new_cars",
+      "export",
+      "suv",
+      "pickup"
+    ],
+    "languages": [
+      "en",
+      "ar",
+      "fr"
+    ],
+    "export_destinations": [
+      "AF",
+      "NG",
+      "CI",
+      "SN",
+      "MA",
+      "DZ"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=premiumifza"
+  },
+  {
+    "google_place_id": "ChIJDAFZA001DUBAIairport",
+    "company_name": "Airport Auto Trading DAFZA",
+    "free_zone": "DAFZA",
+    "dealer_type": "dealer",
+    "phone": "+971 4 299 5566",
+    "whatsapp": "https://wa.me/971504433221",
+    "email": null,
+    "website": null,
+    "address": "Dubai Airport Free Zone (DAFZA), Dubai",
+    "lat": 25.2532,
+    "lng": 55.3657,
+    "rating": 3.8,
+    "review_count": 9,
+    "specialties": [
+      "new_cars",
+      "export",
+      "import"
+    ],
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "export_destinations": [
+      "AF",
+      "ME",
+      "AS"
+    ],
+    "subscription_tier": "basic",
+    "is_verified": false,
+    "google_maps_url": "https://maps.google.com/?cid=dafzaauto"
+  }
+]

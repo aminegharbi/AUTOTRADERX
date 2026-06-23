@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoTradeX Dubai — Platform UI</title>
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --bg2: #111118;
+    --bg3: #1a1a24;
+    --border: rgba(255,255,255,0.08);
+    --border2: rgba(255,255,255,0.14);
+    --text: #f0f0f5;
+    --text2: #8888aa;
+    --text3: #555570;
+    --accent: #3b82f6;
+    --accent2: #6366f1;
+    --green: #10b981;
+    --amber: #f59e0b;
+    --red: #ef4444;
+    --gold: #d4af37;
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         background: var(--bg); color: var(--text); min-height: 100vh; }
+
+  /* NAV */
+  nav {
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 0 24px; height: 60px; background: var(--bg2);
+    border-bottom: 1px solid var(--border); position: sticky; top:0; z-index:100;
+  }
+  .logo { display:flex; align-items:center; gap:10px; }
+  .logo-mark { width:32px; height:32px; background: linear-gradient(135deg,#3b82f6,#6366f1);
+               border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:16px; }
+  .logo-text { font-weight:700; font-size:16px; letter-spacing:-0.3px; }
+  .logo-sub { font-size:11px; color:var(--text2); letter-spacing:1px; text-transform:uppercase; }
+  .nav-tabs { display:flex; gap:4px; }
+  .nav-tab { padding:6px 14px; border-radius:6px; font-size:13px; cursor:pointer;
+             color:var(--text2); transition:all .15s; border:none; background:none; }
+  .nav-tab:hover { background:var(--bg3); color:var(--text); }
+  .nav-tab.active { background:var(--bg3); color:var(--text); }
+  .nav-right { display:flex; align-items:center; gap:12px; }
+  .avatar { width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#3b82f6,#8b5cf6);
+            display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600; }
+  .badge-pill { background:var(--red); color:white; font-size:10px; font-weight:700;
+                padding:2px 7px; border-radius:99px; }
+
+  /* PANELS */
+  .panel { display:none; }
+  .panel.active { display:flex; }
+
+  /* SIDEBAR */
+  .layout { display:flex; height:calc(100vh - 60px); overflow:hidden; }
+  .sidebar { width:220px; background:var(--bg2); border-right:1px solid var(--border);
+             padding:20px 12px; display:flex; flex-direction:column; gap:4px; flex-shrink:0; }
+  .sidebar-item { display:flex; align-items:center; gap:10px; padding:9px 12px;
+                  border-radius:var(--radius-sm); font-size:13px; cursor:pointer;
+                  color:var(--text2); transition:all .15s; }
+  .sidebar-item:hover { background:var(--bg3); color:var(--text); }
+  .sidebar-item.active { background:rgba(59,130,246,0.12); color:var(--accent); }
+  .sidebar-item .icon { width:18px; text-align:center; font-size:16px; }
+  .sidebar-section { font-size:10px; text-transform:uppercase; letter-spacing:1px;
+                     color:var(--text3); padding:16px 12px 6px; font-weight:600; }
+  .content { flex:1; overflow-y:auto; padding:24px; }
+
+  /* CARDS */
+  .card { background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius); padding:20px; }
+  .card-sm { background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius-sm); padding:16px; }
+
+  /* STATS GRID */
+  .stats-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:24px; }
+  .stat-card { background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius);
+               padding:20px; position:relative; overflow:hidden; }
+  .stat-label { font-size:12px; color:var(--text2); font-weight:500; }
+  .stat-value { font-size:28px; font-weight:700; margin:8px 0 4px; letter-spacing:-1px; }
+  .stat-change { font-size:12px; }
+  .stat-change.up { color:var(--green); }
+  .stat-change.down { color:var(--red); }
+  .stat-icon { position:absolute; right:16px; top:16px; font-size:22px; opacity:0.3; }
+
+  /* GRIDS */
+  .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+
+  /* VEHICLE CARDS */
+  .vehicle-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:20px; }
+  .vehicle-card { background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius);
+                  overflow:hidden; cursor:pointer; transition:all .2s; }
+  .vehicle-card:hover { border-color:var(--border2); transform:translateY(-2px); }
+  .vehicle-img { width:100%; height:160px; object-fit:cover; background:var(--bg3);
+                 display:flex; align-items:center; justify-content:center; font-size:40px; position:relative; }
+  .vehicle-status-badge { position:absolute; top:10px; left:10px; font-size:10px; font-weight:700;
+                          padding:3px 8px; border-radius:99px; text-transform:uppercase; letter-spacing:.5px; }
+  .status-available { background:rgba(16,185,129,0.2); color:#34d399; border:1px solid rgba(16,185,129,0.3); }
+  .status-reserved { background:rgba(245,158,11,0.2); color:#fbbf24; border:1px solid rgba(245,158,11,0.3); }
+  .status-sold { background:rgba(239,68,68,0.2); color:#f87171; border:1px solid rgba(239,68,68,0.3); }
+  .ai-badge { position:absolute; top:10px; right:10px; background:rgba(99,102,241,0.85);
+              color:white; font-size:9px; font-weight:700; padding:3px 7px; border-radius:99px; }
+  .vehicle-info { padding:14px; }
+  .vehicle-name { font-size:14px; font-weight:600; margin-bottom:4px; }
+  .vehicle-specs { font-size:12px; color:var(--text2); margin-bottom:10px; }
+  .vehicle-price { font-size:18px; font-weight:700; color:var(--text); }
+  .vehicle-price-sub { font-size:11px; color:var(--text2); }
+  .vehicle-actions { display:flex; gap:8px; margin-top:12px; padding-top:12px; border-top:1px solid var(--border); }
+
+  /* BUTTONS */
+  .btn { padding:7px 14px; border-radius:var(--radius-sm); font-size:12px; font-weight:600;
+         cursor:pointer; transition:all .15s; border:none; }
+  .btn-primary { background:var(--accent); color:white; }
+  .btn-primary:hover { background:#2563eb; }
+  .btn-sm { padding:5px 10px; font-size:11px; }
+  .btn-outline { background:transparent; color:var(--text2); border:1px solid var(--border2); }
+  .btn-outline:hover { background:var(--bg3); color:var(--text); }
+  .btn-ghost { background:transparent; color:var(--text2); }
+  .btn-ghost:hover { background:var(--bg3); color:var(--text); }
+  .btn-green { background:rgba(16,185,129,0.15); color:var(--green); border:1px solid rgba(16,185,129,0.2); }
+  .btn-red { background:rgba(239,68,68,0.12); color:var(--red); border:1px solid rgba(239,68,68,0.2); }
+
+  /* TABLE */
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th { text-align:left; padding:10px 14px; color:var(--text2); font-size:11px;
+       font-weight:600; text-transform:uppercase; letter-spacing:.5px; border-bottom:1px solid var(--border); }
+  td { padding:12px 14px; border-bottom:1px solid var(--border); }
+  tr:last-child td { border-bottom:none; }
+  tr:hover td { background:rgba(255,255,255,0.02); }
+
+  /* AI UPLOAD */
+  .upload-zone { border:2px dashed var(--border2); border-radius:var(--radius); padding:48px;
+                 text-align:center; cursor:pointer; transition:all .2s; }
+  .upload-zone:hover { border-color:var(--accent); background:rgba(59,130,246,0.05); }
+  .upload-zone.drag { border-color:var(--accent); background:rgba(59,130,246,0.08); }
+
+  /* AI PROGRESS */
+  .ai-step { display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid var(--border); }
+  .ai-step:last-child { border:none; }
+  .ai-dot { width:8px;height:8px;border-radius:50%; flex-shrink:0; }
+  .ai-dot.done { background:var(--green); }
+  .ai-dot.active { background:var(--accent); animation:pulse 1s infinite; }
+  .ai-dot.pending { background:var(--bg3); border:1px solid var(--border2); }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.4} }
+
+  /* PIPELINE */
+  .pipeline { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin-top:20px; }
+  .pipeline-col { background:var(--bg3); border-radius:var(--radius-sm); padding:12px; min-height:200px; }
+  .pipeline-title { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.5px;
+                    color:var(--text2); margin-bottom:12px; display:flex; align-items:center; gap:6px; }
+  .pipeline-count { background:var(--bg2); border-radius:99px; padding:1px 7px; font-size:10px; }
+  .lead-card { background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius-sm);
+               padding:12px; margin-bottom:8px; cursor:pointer; }
+  .lead-name { font-size:12px; font-weight:600; }
+  .lead-car { font-size:11px; color:var(--text2); margin-top:2px; }
+  .lead-value { font-size:12px; color:var(--green); font-weight:700; margin-top:6px; }
+
+  /* SEARCH BAR */
+  .search-bar { display:flex; gap:12px; margin-bottom:24px; }
+  .search-input { flex:1; background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius-sm);
+                  padding:10px 16px; font-size:13px; color:var(--text); outline:none; }
+  .search-input:focus { border-color:var(--accent); }
+  .filter-chip { padding:8px 14px; border-radius:99px; font-size:12px; cursor:pointer; transition:all .15s; }
+  .filter-chip.active { background:var(--accent); color:white; }
+  .filter-chip:not(.active) { background:var(--bg2); border:1px solid var(--border); color:var(--text2); }
+
+  /* PROGRESS BAR */
+  .progress-bar { height:6px; background:var(--bg3); border-radius:99px; overflow:hidden; }
+  .progress-fill { height:100%; border-radius:99px; transition:width .5s; }
+
+  /* SPARK AREA CHART */
+  .chart-area { height:80px; position:relative; overflow:hidden; }
+
+  /* NOTIFICATION */
+  .notif { display:flex; align-items:flex-start; gap:12px; padding:14px;
+           border-bottom:1px solid var(--border); }
+  .notif:last-child { border:none; }
+  .notif-dot { width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:5px;flex-shrink:0; }
+
+  /* VERIFIED BADGE */
+  .verified { color:var(--accent); font-size:13px; }
+
+  /* SECTION HEADER */
+  .section-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; }
+  .section-title { font-size:16px; font-weight:600; }
+  .section-sub { font-size:12px; color:var(--text2); margin-top:2px; }
+
+  /* TABS */
+  .tab-list { display:flex; gap:4px; border-bottom:1px solid var(--border); margin-bottom:20px; }
+  .tab { padding:10px 16px; font-size:13px; cursor:pointer; color:var(--text2);
+         border-bottom:2px solid transparent; transition:all .15s; }
+  .tab.active { color:var(--text); border-bottom-color:var(--accent); }
+
+  /* TAG */
+  .tag { padding:3px 8px; border-radius:99px; font-size:11px; font-weight:500; }
+  .tag-blue { background:rgba(59,130,246,0.15); color:#60a5fa; }
+  .tag-green { background:rgba(16,185,129,0.15); color:#34d399; }
+  .tag-amber { background:rgba(245,158,11,0.15); color:#fbbf24; }
+  .tag-purple { background:rgba(139,92,246,0.15); color:#a78bfa; }
+
+  /* MINI CHART (SVG) */
+  .mini-bar { display:flex; align-items:flex-end; gap:3px; height:40px; }
+  .mini-bar-item { flex:1; border-radius:3px 3px 0 0; transition:height .3s; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-mark">🚗</div>
+    <div>
+      <div class="logo-text">AutoTradeX</div>
+      <div class="logo-sub">Dubai Free Zone</div>
+    </div>
+  </div>
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="showPanel('dashboard')">Dashboard</button>
+    <button class="nav-tab" onclick="showPanel('inventory')">Inventory</button>
+    <button class="nav-tab" onclick="showPanel('ai')">AI Add Vehicle</button>
+    <button class="nav-tab" onclick="showPanel('marketplace')">Marketplace</button>
+    <button class="nav-tab" onclick="showPanel('crm')">CRM</button>
+    <button class="nav-tab" onclick="showPanel('admin')">Admin</button>
+  </div>
+  <div class="nav-right">
+    <span class="badge-pill">3</span>
+    <button class="btn btn-primary btn-sm" onclick="showPanel('ai')">+ Add Vehicle</button>
+    <div class="avatar">AH</div>
+  </div>
+</nav>
+
+<!-- ══════════════════ DASHBOARD ══════════════════ -->
+<div id="panel-dashboard" class="panel active layout">
+  <div class="sidebar">
+    <div class="sidebar-section">Main</div>
+    <div class="sidebar-item active"><span class="icon">📊</span> Dashboard</div>
+    <div class="sidebar-item" onclick="showPanel('inventory')"><span class="icon">🚗</span> Inventory</div>
+    <div class="sidebar-item" onclick="showPanel('ai')"><span class="icon">🤖</span> AI Add Vehicle</div>
+    <div class="sidebar-item" onclick="showPanel('crm')"><span class="icon">👥</span> CRM / Leads</div>
+    <div class="sidebar-section">Analytics</div>
+    <div class="sidebar-item"><span class="icon">💰</span> Revenue</div>
+    <div class="sidebar-item"><span class="icon">📈</span> Market Trends</div>
+    <div class="sidebar-section">Settings</div>
+    <div class="sidebar-item"><span class="icon">🏢</span> Company Profile</div>
+    <div class="sidebar-item"><span class="icon">💳</span> Subscription</div>
+    <div class="sidebar-item"><span class="icon">⚙️</span> Settings</div>
+    <div style="margin-top:auto">
+      <div class="card-sm" style="background:rgba(59,130,246,0.08);border-color:rgba(59,130,246,0.2)">
+        <div style="font-size:11px;color:#60a5fa;font-weight:600">PRO PLAN</div>
+        <div style="font-size:12px;color:var(--text2);margin-top:4px">487 / 500 listings</div>
+        <div class="progress-bar" style="margin-top:8px">
+          <div class="progress-fill" style="width:97%;background:var(--amber)"></div>
+        </div>
+        <button class="btn btn-primary btn-sm" style="width:100%;margin-top:10px">Upgrade →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div>
+        <div class="section-title">Good morning, Ahmed 👋</div>
+        <div class="section-sub">Here's what's happening at Al-Rashid Motors today</div>
+      </div>
+      <div style="display:flex;gap:8px;font-size:12px;color:var(--text2);align-items:center">
+        <span>🕐 Last updated: 2 min ago</span>
+        <button class="btn btn-outline btn-sm">Export</button>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-icon">🚗</span>
+        <div class="stat-label">Total inventory</div>
+        <div class="stat-value">487</div>
+        <div class="stat-change up">↑ 23 this month</div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">✅</span>
+        <div class="stat-label">Available</div>
+        <div class="stat-value" style="color:var(--green)">342</div>
+        <div class="stat-change">70.2% of stock</div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">💰</span>
+        <div class="stat-label">Stock value</div>
+        <div class="stat-value">AED 42M</div>
+        <div class="stat-change up">↑ 8.3% vs last month</div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">📅</span>
+        <div class="stat-label">Sold this month</div>
+        <div class="stat-value">38</div>
+        <div class="stat-change up">↑ 12 vs June</div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="gap:16px;margin-bottom:16px">
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title" style="font-size:14px">Monthly sales</div>
+          <span class="tag tag-green">+22% YoY</span>
+        </div>
+        <div style="display:flex;align-items:flex-end;gap:6px;height:100px;margin-top:12px">
+          <div style="flex:1;background:rgba(59,130,246,0.3);border-radius:4px 4px 0 0;height:40%"></div>
+          <div style="flex:1;background:rgba(59,130,246,0.3);border-radius:4px 4px 0 0;height:55%"></div>
+          <div style="flex:1;background:rgba(59,130,246,0.3);border-radius:4px 4px 0 0;height:42%"></div>
+          <div style="flex:1;background:rgba(59,130,246,0.3);border-radius:4px 4px 0 0;height:70%"></div>
+          <div style="flex:1;background:rgba(59,130,246,0.3);border-radius:4px 4px 0 0;height:60%"></div>
+          <div style="flex:1;background:rgba(59,130,246,0.3);border-radius:4px 4px 0 0;height:80%"></div>
+          <div style="flex:1;background:var(--accent);border-radius:4px 4px 0 0;height:95%"></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--text2);margin-top:6px">
+          <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title" style="font-size:14px">Top selling makes</div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px">
+              <span>Toyota</span><span style="color:var(--text2)">94 sold · AED 12.4M</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:72%;background:var(--accent)"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px">
+              <span>Land Rover</span><span style="color:var(--text2)">61 sold · AED 18.2M</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:58%;background:#6366f1"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px">
+              <span>Lexus</span><span style="color:var(--text2)">48 sold · AED 8.1M</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:42%;background:var(--green)"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px">
+              <span>BMW</span><span style="color:var(--text2)">39 sold · AED 9.8M</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:34%;background:var(--amber)"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="section-title" style="font-size:14px;margin-bottom:16px">AI pricing alerts</div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;align-items:center;gap:12px;padding:10px;background:rgba(239,68,68,0.06);border-radius:8px;border:1px solid rgba(239,68,68,0.15)">
+            <span>🔴</span>
+            <div style="flex:1">
+              <div style="font-size:12px;font-weight:600">2022 BMW X5 — Overpriced</div>
+              <div style="font-size:11px;color:var(--text2)">AED 285,000 · Market suggests 248,000</div>
+            </div>
+            <button class="btn btn-outline btn-sm">Adjust</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:10px;background:rgba(245,158,11,0.06);border-radius:8px;border:1px solid rgba(245,158,11,0.15)">
+            <span>🟡</span>
+            <div style="flex:1">
+              <div style="font-size:12px;font-weight:600">2023 Land Cruiser — Slow moving</div>
+              <div style="font-size:11px;color:var(--text2)">Listed 47 days · Consider 5% reduction</div>
+            </div>
+            <button class="btn btn-outline btn-sm">Review</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:10px;background:rgba(16,185,129,0.06);border-radius:8px;border:1px solid rgba(16,185,129,0.15)">
+            <span>🟢</span>
+            <div style="flex:1">
+              <div style="font-size:12px;font-weight:600">2024 Lexus LX600 — Underpriced</div>
+              <div style="font-size:11px;color:var(--text2)">AED 520,000 · Can list at 545,000</div>
+            </div>
+            <button class="btn btn-outline btn-sm">Update</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title" style="font-size:14px;margin-bottom:16px">Recent activity</div>
+        <div class="notif">
+          <div class="notif-dot"></div>
+          <div>
+            <div style="font-size:12px;font-weight:500">New inquiry on 2024 GX550</div>
+            <div style="font-size:11px;color:var(--text2)">Khalid Al-Mansouri via WhatsApp · 12 min ago</div>
+          </div>
+        </div>
+        <div class="notif">
+          <div class="notif-dot" style="background:var(--green)"></div>
+          <div>
+            <div style="font-size:12px;font-weight:500">Vehicle sold: 2022 Range Rover Sport</div>
+            <div style="font-size:11px;color:var(--text2)">AED 385,000 · 2 hours ago</div>
+          </div>
+        </div>
+        <div class="notif">
+          <div class="notif-dot" style="background:var(--amber)"></div>
+          <div>
+            <div style="font-size:12px;font-weight:500">Availability alert triggered</div>
+            <div style="font-size:11px;color:var(--text2)">3 buyers notified about new Land Cruiser</div>
+          </div>
+        </div>
+        <div class="notif">
+          <div class="notif-dot" style="background:var(--accent2)"></div>
+          <div>
+            <div style="font-size:12px;font-weight:500">AI scan completed</div>
+            <div style="font-size:11px;color:var(--text2)">2023 Porsche Cayenne · 9.2s · Confidence 97%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ INVENTORY ══════════════════ -->
+<div id="panel-inventory" class="panel layout">
+  <div class="sidebar">
+    <div class="sidebar-section">Inventory</div>
+    <div class="sidebar-item active"><span class="icon">📋</span> All vehicles</div>
+    <div class="sidebar-item"><span class="icon">✅</span> Available (342)</div>
+    <div class="sidebar-item"><span class="icon">🔒</span> Reserved (68)</div>
+    <div class="sidebar-item"><span class="icon">⏳</span> Pending (22)</div>
+    <div class="sidebar-item"><span class="icon">✈️</span> Exported (41)</div>
+    <div class="sidebar-item"><span class="icon">🚢</span> In Transit (14)</div>
+    <div class="sidebar-section">Tools</div>
+    <div class="sidebar-item"><span class="icon">📤</span> Bulk Upload CSV</div>
+    <div class="sidebar-item"><span class="icon">🔍</span> VIN Decoder</div>
+    <div class="sidebar-item"><span class="icon">📊</span> Aging Report</div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-title">Vehicle Inventory</div>
+      <div style="display:flex;gap:8px">
+        <button class="btn btn-outline">📤 Export CSV</button>
+        <button class="btn btn-primary" onclick="showPanel('ai')">+ AI Add Vehicle</button>
+      </div>
+    </div>
+
+    <div class="search-bar">
+      <input class="search-input" placeholder="🔍  Search by make, model, VIN, color...">
+      <span class="filter-chip active">All</span>
+      <span class="filter-chip">Toyota</span>
+      <span class="filter-chip">Land Rover</span>
+      <span class="filter-chip">Lexus</span>
+      <span class="filter-chip">BMW</span>
+    </div>
+
+    <div class="vehicle-grid">
+      <div class="vehicle-card" onclick="alert('Open vehicle detail →')">
+        <div class="vehicle-img" style="background:linear-gradient(135deg,#1a1a30,#2a2a40)">
+          🚙
+          <div class="vehicle-status-badge status-available">Available</div>
+          <div class="ai-badge">AI ✓ 97%</div>
+        </div>
+        <div class="vehicle-info">
+          <div class="vehicle-name">2024 Toyota Land Cruiser LC300</div>
+          <div class="vehicle-specs">VX-R · GCC Spec · 0 km · White</div>
+          <div class="vehicle-price">AED 389,000</div>
+          <div class="vehicle-price-sub">AI suggests: 385,000–395,000 ✓</div>
+          <div class="vehicle-actions">
+            <button class="btn btn-outline btn-sm">Edit</button>
+            <button class="btn btn-green btn-sm">Reserve</button>
+            <button class="btn btn-ghost btn-sm">⋯</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="vehicle-card">
+        <div class="vehicle-img" style="background:linear-gradient(135deg,#1a2030,#2a3040)">
+          🏎️
+          <div class="vehicle-status-badge status-reserved">Reserved</div>
+          <div class="ai-badge">AI ✓ 94%</div>
+        </div>
+        <div class="vehicle-info">
+          <div class="vehicle-name">2023 Range Rover Sport HSE</div>
+          <div class="vehicle-specs">P400 · US Spec · 8,200 km · Santorini Black</div>
+          <div class="vehicle-price">AED 385,000</div>
+          <div class="vehicle-price-sub" style="color:var(--red)">⚠️ AI: consider 365,000</div>
+          <div class="vehicle-actions">
+            <button class="btn btn-outline btn-sm">Edit</button>
+            <button class="btn btn-red btn-sm">Release</button>
+            <button class="btn btn-ghost btn-sm">⋯</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="vehicle-card">
+        <div class="vehicle-img" style="background:linear-gradient(135deg,#201a1a,#302828)">
+          🚗
+          <div class="vehicle-status-badge status-available">Available</div>
+          <div class="ai-badge">AI ✓ 99%</div>
+        </div>
+        <div class="vehicle-info">
+          <div class="vehicle-name">2024 Lexus LX600 Ultra Luxury</div>
+          <div class="vehicle-specs">V6 Twin Turbo · GCC · 0 km · Sonic Copper</div>
+          <div class="vehicle-price">AED 520,000</div>
+          <div class="vehicle-price-sub" style="color:var(--green)">💡 AI: can list at 545,000</div>
+          <div class="vehicle-actions">
+            <button class="btn btn-outline btn-sm">Edit</button>
+            <button class="btn btn-green btn-sm">Reserve</button>
+            <button class="btn btn-ghost btn-sm">⋯</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ AI ADD VEHICLE ══════════════════ -->
+<div id="panel-ai" class="panel layout">
+  <div class="sidebar">
+    <div class="sidebar-section">Steps</div>
+    <div class="sidebar-item active"><span class="icon">📷</span> 1. Upload photos</div>
+    <div class="sidebar-item" style="opacity:.4"><span class="icon">🤖</span> 2. AI analysis</div>
+    <div class="sidebar-item" style="opacity:.4"><span class="icon">✅</span> 3. Confirm & list</div>
+  </div>
+
+  <div class="content" style="max-width:760px">
+    <div class="section-title">Add Vehicle with AI</div>
+    <div class="section-sub" style="margin-bottom:24px">Upload 1–2 photos — AI will detect make, model, specs, and generate a full listing in under 15 seconds</div>
+
+    <div id="ai-step1">
+      <div class="upload-zone" id="uploadZone" onclick="startAI()">
+        <div style="font-size:48px;margin-bottom:16px">📷</div>
+        <div style="font-size:16px;font-weight:600;margin-bottom:8px">Drop vehicle photos here</div>
+        <div style="font-size:13px;color:var(--text2);margin-bottom:20px">Or click to select · Max 2 photos · JPG, PNG, WebP</div>
+        <button class="btn btn-primary" onclick="startAI()">Select Photos & Analyze</button>
+      </div>
+    </div>
+
+    <div id="ai-step2" style="display:none">
+      <div class="card" style="margin-bottom:20px">
+        <div style="font-size:14px;font-weight:600;margin-bottom:16px;display:flex;align-items:center;gap:8px">
+          <span id="ai-spinner" style="animation:spin 1s linear infinite;display:inline-block">⚙️</span>
+          AI analyzing your vehicle...
+        </div>
+        <div id="ai-steps-list">
+          <div class="ai-step"><div class="ai-dot done"></div><div style="font-size:12px">Image validated &amp; uploaded</div><span style="margin-left:auto;font-size:11px;color:var(--green)">✓ 0.4s</span></div>
+          <div class="ai-step"><div class="ai-dot active" id="step-dot-2"></div><div style="font-size:12px" id="step-text-2">Detecting vehicle make &amp; model...</div><span style="margin-left:auto;font-size:11px;color:var(--text2)" id="step-time-2">—</span></div>
+          <div class="ai-step"><div class="ai-dot pending" id="step-dot-3"></div><div style="font-size:12px;color:var(--text2)">Extracting trim, color &amp; specs</div><span style="margin-left:auto;font-size:11px;color:var(--text2)">—</span></div>
+          <div class="ai-step"><div class="ai-dot pending" id="step-dot-4"></div><div style="font-size:12px;color:var(--text2)">VIN recognition &amp; decoding</div><span style="margin-left:auto;font-size:11px;color:var(--text2)">—</span></div>
+          <div class="ai-step"><div class="ai-dot pending" id="step-dot-5"></div><div style="font-size:12px;color:var(--text2)">AI price prediction</div><span style="margin-left:auto;font-size:11px;color:var(--text2)">—</span></div>
+          <div class="ai-step"><div class="ai-dot pending" id="step-dot-6"></div><div style="font-size:12px;color:var(--text2)">Generating listing &amp; SEO content</div><span style="margin-left:auto;font-size:11px;color:var(--text2)">—</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="ai-step3" style="display:none">
+      <div style="background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.2);border-radius:var(--radius);padding:14px;margin-bottom:20px;display:flex;align-items:center;gap:10px">
+        <span style="font-size:20px">✅</span>
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--green)">AI Analysis Complete — 11.2 seconds</div>
+          <div style="font-size:12px;color:var(--text2)">Confidence: 97% · Review and confirm the details below</div>
+        </div>
+      </div>
+
+      <div class="grid-2" style="gap:16px;margin-bottom:16px">
+        <div class="card">
+          <div style="font-size:12px;font-weight:600;color:var(--accent);margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px">Vehicle identity</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px">
+            <div><div style="color:var(--text2);margin-bottom:3px">Make</div><div style="font-weight:600">Toyota</div></div>
+            <div><div style="color:var(--text2);margin-bottom:3px">Model</div><div style="font-weight:600">Land Cruiser</div></div>
+            <div><div style="color:var(--text2);margin-bottom:3px">Year</div><div style="font-weight:600">2024</div></div>
+            <div><div style="color:var(--text2);margin-bottom:3px">Trim</div><div style="font-weight:600">GR Sport</div></div>
+            <div><div style="color:var(--text2);margin-bottom:3px">Body type</div><div style="font-weight:600">SUV</div></div>
+            <div><div style="color:var(--text2);margin-bottom:3px">Generation</div><div style="font-weight:600">LC300</div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="font-size:12px;font-weight:600;color:var(--accent);margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px">Technical specs</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px">
+            <div><div style="color:var(--text2);margin-bottom:3px">Engine</div><div style="font-weight:600">3.5L V6 TT</div></div>
+            <div><div style="color:var(--text2);margin-bottom:3px">Fuel</div><div style="font-weight:600">Petrol</div></div>
+            <div><div style="color:var(--text2);margin-bottom:3px">Transmission</div><div style="font-weight:600">10-Speed Auto</div></div>
+            <div><div style="color:var(--text2);margin-bottom:3px">Drive</div><div style="font-weight:600">4WD</div></div>
+            <div><div style="color:var(--text2);margin-bottom:3px">Exterior</div><div style="font-weight:600">White Pearl</div></div>
+            <div><div style="color:var(--text2);margin-bottom:3px">Interior</div><div style="font-weight:600">Black Leather</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:16px">
+        <div style="font-size:12px;font-weight:600;color:var(--accent);margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px">AI pricing recommendation</div>
+        <div style="display:flex;align-items:center;gap:24px">
+          <div style="text-align:center">
+            <div style="font-size:11px;color:var(--text2);margin-bottom:4px">Min price</div>
+            <div style="font-size:18px;font-weight:700;color:var(--text2)">AED 375,000</div>
+          </div>
+          <div style="text-align:center;flex:1">
+            <div style="font-size:11px;color:var(--green);margin-bottom:4px;font-weight:600">✦ AI SUGGESTED</div>
+            <div style="font-size:28px;font-weight:800;color:var(--text)">AED 389,000</div>
+            <div style="font-size:11px;color:var(--text2)">Based on 12 similar sold vehicles</div>
+          </div>
+          <div style="text-align:center">
+            <div style="font-size:11px;color:var(--text2);margin-bottom:4px">Max price</div>
+            <div style="font-size:18px;font-weight:700;color:var(--text2)">AED 405,000</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:20px">
+        <div style="font-size:12px;font-weight:600;color:var(--accent);margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px">AI-generated listing title</div>
+        <div style="font-size:15px;font-weight:600;margin-bottom:12px">2024 Toyota Land Cruiser GR Sport 3.5L V6 TT — GCC Spec, Brand New, White Pearl</div>
+        <div style="font-size:12px;color:var(--text2);line-height:1.7">
+          Introducing the all-new 2024 Toyota Land Cruiser GR Sport — the pinnacle of off-road capability and luxury refinement. This pristine GCC-specification Land Cruiser delivers 409 horsepower through its twin-turbocharged 3.5L V6 engine paired with a smooth 10-speed automatic transmission and full-time 4WD system...
+        </div>
+      </div>
+
+      <div style="display:flex;gap:12px">
+        <button class="btn btn-outline" style="flex:1" onclick="resetAI()">← Re-analyze</button>
+        <button class="btn btn-primary" style="flex:2;font-size:14px" onclick="alert('✅ Vehicle listed! Syncing to marketplace and Elasticsearch...')">
+          ✅ Confirm & Publish Listing
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ MARKETPLACE ══════════════════ -->
+<div id="panel-marketplace" class="panel layout">
+  <div class="sidebar">
+    <div class="sidebar-section">Filters</div>
+    <div style="padding:0 8px;display:flex;flex-direction:column;gap:10px">
+      <div>
+        <div style="font-size:11px;color:var(--text2);margin-bottom:6px;font-weight:600">Make</div>
+        <div style="display:flex;flex-direction:column;gap:4px;font-size:12px">
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" checked> Toyota (94)</label>
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox"> Land Rover (61)</label>
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox"> Lexus (48)</label>
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox"> BMW (39)</label>
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox"> Porsche (22)</label>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:11px;color:var(--text2);margin-bottom:6px;font-weight:600">Price (AED)</div>
+        <div style="font-size:12px;color:var(--text2)">50,000 — 2,000,000</div>
+        <input type="range" min="50000" max="2000000" value="500000" style="width:100%;margin-top:8px">
+      </div>
+      <div>
+        <div style="font-size:11px;color:var(--text2);margin-bottom:6px;font-weight:600">Body type</div>
+        <div style="display:flex;flex-wrap:wrap;gap:4px">
+          <span class="filter-chip active" style="font-size:10px;padding:4px 10px">SUV</span>
+          <span class="filter-chip" style="font-size:10px;padding:4px 10px">Sedan</span>
+          <span class="filter-chip" style="font-size:10px;padding:4px 10px">Coupe</span>
+          <span class="filter-chip" style="font-size:10px;padding:4px 10px">Pickup</span>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:11px;color:var(--text2);margin-bottom:6px;font-weight:600">Fuel type</div>
+        <div style="display:flex;flex-wrap:wrap;gap:4px">
+          <span class="filter-chip active" style="font-size:10px;padding:4px 10px">Petrol</span>
+          <span class="filter-chip" style="font-size:10px;padding:4px 10px">Hybrid</span>
+          <span class="filter-chip" style="font-size:10px;padding:4px 10px">Electric</span>
+          <span class="filter-chip" style="font-size:10px;padding:4px 10px">Diesel</span>
+        </div>
+      </div>
+      <div>
+        <label style="display:flex;align-items:center;gap:8px;font-size:12px;cursor:pointer">
+          <input type="checkbox" checked> Export eligible only
+        </label>
+        <label style="display:flex;align-items:center;gap:8px;font-size:12px;cursor:pointer;margin-top:8px">
+          <input type="checkbox"> GCC Spec only
+        </label>
+      </div>
+      <button class="btn btn-primary" style="width:100%;margin-top:8px">Apply Filters</button>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div>
+        <div class="section-title">Dubai Vehicle Marketplace</div>
+        <div class="section-sub">1,247 vehicles available · Updated in real time</div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <span style="font-size:12px;color:var(--text2)">Sort:</span>
+        <select style="background:var(--bg2);border:1px solid var(--border);color:var(--text);padding:6px 10px;border-radius:6px;font-size:12px">
+          <option>Newest listed</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+          <option>Best AI value</option>
+        </select>
+        <button class="btn btn-outline btn-sm" onclick="alert('Set availability alert — get notified when matching vehicles are listed!')">🔔 Alert</button>
+      </div>
+    </div>
+
+    <div class="vehicle-grid">
+      <div class="vehicle-card">
+        <div class="vehicle-img" style="background:linear-gradient(135deg,#1a1a30,#2a2a40)">🚙
+          <div class="vehicle-status-badge status-available">Available</div>
+        </div>
+        <div class="vehicle-info">
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px">
+            <div class="verified">✓</div>
+            <div style="font-size:11px;color:var(--text2)">Al-Rashid Motors</div>
+            <div class="tag tag-blue" style="margin-left:auto">Export</div>
+          </div>
+          <div class="vehicle-name">2024 Toyota Land Cruiser LC300 VX-R</div>
+          <div class="vehicle-specs">0 km · GCC Spec · Dubai, JAFZA</div>
+          <div class="vehicle-price">AED 389,000</div>
+          <div class="vehicle-actions">
+            <button class="btn btn-outline btn-sm">View</button>
+            <button class="btn btn-green btn-sm">WhatsApp</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="vehicle-card">
+        <div class="vehicle-img" style="background:linear-gradient(135deg,#201020,#301040)">🏎️
+          <div class="vehicle-status-badge status-available">Available</div>
+        </div>
+        <div class="vehicle-info">
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px">
+            <div class="verified">✓</div>
+            <div style="font-size:11px;color:var(--text2)">Gulf Star Auto</div>
+            <div class="tag tag-green" style="margin-left:auto">GCC</div>
+          </div>
+          <div class="vehicle-name">2024 Lexus LX600 Ultra Luxury</div>
+          <div class="vehicle-specs">0 km · GCC Spec · Copper / Beige</div>
+          <div class="vehicle-price">AED 520,000</div>
+          <div class="vehicle-actions">
+            <button class="btn btn-outline btn-sm">View</button>
+            <button class="btn btn-green btn-sm">WhatsApp</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="vehicle-card">
+        <div class="vehicle-img" style="background:linear-gradient(135deg,#101820,#203040)">🚗
+          <div class="vehicle-status-badge status-available">Available</div>
+        </div>
+        <div class="vehicle-info">
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px">
+            <div class="verified">✓</div>
+            <div style="font-size:11px;color:var(--text2)">Emirates Premium Cars</div>
+            <div class="tag tag-purple" style="margin-left:auto">US Spec</div>
+          </div>
+          <div class="vehicle-name">2023 Range Rover P530 Autobiography</div>
+          <div class="vehicle-specs">4,200 km · Satin Black · Full service history</div>
+          <div class="vehicle-price">AED 680,000</div>
+          <div class="vehicle-actions">
+            <button class="btn btn-outline btn-sm">View</button>
+            <button class="btn btn-green btn-sm">WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ CRM ══════════════════ -->
+<div id="panel-crm" class="panel layout">
+  <div class="sidebar">
+    <div class="sidebar-section">Pipeline</div>
+    <div class="sidebar-item active"><span class="icon">📊</span> All leads (147)</div>
+    <div class="sidebar-item"><span class="icon">🔔</span> New leads (12)</div>
+    <div class="sidebar-item"><span class="icon">⭐</span> Hot leads (8)</div>
+    <div class="sidebar-item"><span class="icon">📅</span> Follow-ups today (5)</div>
+    <div class="sidebar-section">Reports</div>
+    <div class="sidebar-item"><span class="icon">📈</span> Conversion funnel</div>
+    <div class="sidebar-item"><span class="icon">👤</span> By sales rep</div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-title">CRM Pipeline</div>
+      <button class="btn btn-primary">+ New Lead</button>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px">
+      <div class="pipeline-col">
+        <div class="pipeline-title">Lead <span class="pipeline-count">34</span></div>
+        <div class="lead-card">
+          <div class="lead-name">James Wilson</div>
+          <div class="lead-car">🇬🇧 2024 LC300 VX-R</div>
+          <div class="lead-value">AED 389K</div>
+          <div style="display:flex;gap:4px;margin-top:8px">
+            <span class="tag tag-blue">Email</span>
+            <span style="font-size:10px;color:var(--text2);margin-left:auto">2h ago</span>
+          </div>
+        </div>
+        <div class="lead-card">
+          <div class="lead-name">Ali Hassan</div>
+          <div class="lead-car">🇦🇪 2024 Fortuner GR Sport</div>
+          <div class="lead-value">AED 165K</div>
+          <div style="display:flex;gap:4px;margin-top:8px">
+            <span class="tag tag-green">WhatsApp</span>
+          </div>
+        </div>
+      </div>
+      <div class="pipeline-col">
+        <div class="pipeline-title">Qualified <span class="pipeline-count">28</span></div>
+        <div class="lead-card">
+          <div class="lead-name">Khalid Al-Mansouri</div>
+          <div class="lead-car">🇦🇪 2024 GX550 Overtrail</div>
+          <div class="lead-value">AED 285K</div>
+          <div style="display:flex;gap:4px;margin-top:8px">
+            <span class="tag tag-green">WhatsApp</span>
+            <span style="font-size:10px;color:var(--text2);margin-left:auto">Hot 🔥</span>
+          </div>
+        </div>
+      </div>
+      <div class="pipeline-col">
+        <div class="pipeline-title">Offer sent <span class="pipeline-count">19</span></div>
+        <div class="lead-card">
+          <div class="lead-name">Mohammed Farhan</div>
+          <div class="lead-car">🇵🇰 Fleet — 5× Prado</div>
+          <div class="lead-value">AED 975K</div>
+          <div style="display:flex;gap:4px;margin-top:8px">
+            <span class="tag tag-amber">Negotiating</span>
+          </div>
+        </div>
+      </div>
+      <div class="pipeline-col">
+        <div class="pipeline-title">Negotiation <span class="pipeline-count">11</span></div>
+        <div class="lead-card">
+          <div class="lead-name">Zhang Wei</div>
+          <div class="lead-car">🇨🇳 2024 Lexus LX600</div>
+          <div class="lead-value">AED 520K</div>
+          <div style="display:flex;gap:4px;margin-top:8px">
+            <span class="tag tag-purple">Export</span>
+          </div>
+        </div>
+      </div>
+      <div class="pipeline-col">
+        <div class="pipeline-title" style="color:var(--green)">Won ✓ <span class="pipeline-count">38</span></div>
+        <div class="lead-card" style="border-color:rgba(16,185,129,0.2);background:rgba(16,185,129,0.04)">
+          <div class="lead-name">Sarah Al-Otaibi</div>
+          <div class="lead-car">🇰🇼 2022 RR Sport HSE</div>
+          <div class="lead-value">AED 385K</div>
+          <div style="font-size:10px;color:var(--green);margin-top:6px">✓ Sold 2 days ago</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ ADMIN ══════════════════ -->
+<div id="panel-admin" class="panel layout">
+  <div class="sidebar">
+    <div class="sidebar-section">Admin</div>
+    <div class="sidebar-item active"><span class="icon">🏠</span> Overview</div>
+    <div class="sidebar-item"><span class="icon">🏢</span> Dealers (2,847)</div>
+    <div class="sidebar-item"><span class="icon">🚗</span> Vehicles (487K)</div>
+    <div class="sidebar-item"><span class="icon">👥</span> Users (18.4K)</div>
+    <div class="sidebar-item"><span class="icon">💳</span> Subscriptions</div>
+    <div class="sidebar-item"><span class="icon">🤖</span> AI Usage</div>
+    <div class="sidebar-item"><span class="icon">⭐</span> Reviews</div>
+    <div class="sidebar-item"><span class="icon">📊</span> Platform analytics</div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-title">Super Admin Panel</div>
+      <div class="tag tag-blue">Super Admin · Rami Al-Farsi</div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-icon">🏢</span>
+        <div class="stat-label">Active dealers</div>
+        <div class="stat-value">2,847</div>
+        <div class="stat-change up">↑ 143 this month</div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">🚗</span>
+        <div class="stat-label">Total listings</div>
+        <div class="stat-value">487K</div>
+        <div class="stat-change up">↑ 12K this week</div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">🤖</span>
+        <div class="stat-label">AI scans today</div>
+        <div class="stat-value">4,821</div>
+        <div class="stat-change up">Avg 9.3s per scan</div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">💰</span>
+        <div class="stat-label">MRR</div>
+        <div class="stat-value">AED 841K</div>
+        <div class="stat-change up">↑ 18.2% MoM</div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="gap:16px">
+      <div class="card">
+        <div class="section-title" style="font-size:14px;margin-bottom:16px">Recent dealer registrations</div>
+        <table>
+          <thead><tr><th>Dealer</th><th>Plan</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><div style="font-size:12px;font-weight:600">Gulf Motors FZE</div><div style="font-size:11px;color:var(--text2)">JAFZA · 2h ago</div></td>
+              <td><span class="tag tag-blue">Pro</span></td>
+              <td><span class="tag tag-amber">Pending KYC</span></td>
+              <td><button class="btn btn-outline btn-sm">Verify</button></td>
+            </tr>
+            <tr>
+              <td><div style="font-size:12px;font-weight:600">Al-Baraka Auto</div><div style="font-size:11px;color:var(--text2)">IFZA · 5h ago</div></td>
+              <td><span class="tag tag-purple">Enterprise</span></td>
+              <td><span class="tag tag-green">Verified ✓</span></td>
+              <td><button class="btn btn-outline btn-sm">View</button></td>
+            </tr>
+            <tr>
+              <td><div style="font-size:12px;font-weight:600">Premium Cars LLC</div><div style="font-size:11px;color:var(--text2)">DMCC · 1d ago</div></td>
+              <td><span class="tag tag-green">Basic</span></td>
+              <td><span class="tag tag-amber">Pending KYC</span></td>
+              <td><button class="btn btn-outline btn-sm">Verify</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <div class="section-title" style="font-size:14px;margin-bottom:16px">Subscription breakdown</div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:5px">
+              <span>Enterprise (AED 1,999)</span><span style="color:var(--text2)">184 dealers · AED 367K MRR</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:44%;background:#8b5cf6"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:5px">
+              <span>Pro (AED 799)</span><span style="color:var(--text2)">541 dealers · AED 432K MRR</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:51%;background:var(--accent)"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:5px">
+              <span>Basic (AED 299)</span><span style="color:var(--text2)">2,122 dealers · AED 42K MRR</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:5%;background:var(--green)"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+@keyframes spin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+</style>
+
+<script>
+function showPanel(name) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('panel-' + name).classList.add('active');
+  const tabs = ['dashboard','inventory','ai','marketplace','crm','admin'];
+  const idx = tabs.indexOf(name);
+  if (idx >= 0) document.querySelectorAll('.nav-tab')[idx].classList.add('active');
+}
+
+let aiRunning = false;
+function startAI() {
+  if (aiRunning) return;
+  aiRunning = true;
+  document.getElementById('ai-step1').style.display = 'none';
+  document.getElementById('ai-step2').style.display = 'block';
+
+  const steps = [
+    { dot: 'step-dot-2', text: 'Detecting vehicle make & model...', time: '2.1s', delay: 2100 },
+    { dot: 'step-dot-3', text: 'Extracting trim, color & specs', time: '4.8s', delay: 2700 },
+    { dot: 'step-dot-4', text: 'VIN recognition & decoding', time: '6.2s', delay: 1400 },
+    { dot: 'step-dot-5', text: 'AI price prediction', time: '8.4s', delay: 2200 },
+    { dot: 'step-dot-6', text: 'Generating listing & SEO content', time: '11.2s', delay: 2800 },
+  ];
+
+  let cum = 0;
+  steps.forEach((s, i) => {
+    cum += s.delay;
+    setTimeout(() => {
+      // Mark previous done
+      const prevDot = i === 0 ? null : document.getElementById(steps[i-1].dot);
+      if (prevDot) { prevDot.classList.remove('active'); prevDot.classList.add('done'); }
+      // Activate current
+      const dot = document.getElementById(s.dot);
+      dot.classList.remove('pending'); dot.classList.add('active');
+      const timeEl = dot.parentElement.querySelector('.step-time-2') ||
+                     dot.nextElementSibling.nextElementSibling;
+      // Last step → show result
+      if (i === steps.length - 1) {
+        setTimeout(() => {
+          dot.classList.remove('active'); dot.classList.add('done');
+          document.getElementById('ai-step2').style.display = 'none';
+          document.getElementById('ai-step3').style.display = 'block';
+        }, 600);
+      }
+    }, cum);
+  });
+}
+
+function resetAI() {
+  aiRunning = false;
+  document.getElementById('ai-step1').style.display = 'block';
+  document.getElementById('ai-step2').style.display = 'none';
+  document.getElementById('ai-step3').style.display = 'none';
+}
+</script>
+</body>
+</html>

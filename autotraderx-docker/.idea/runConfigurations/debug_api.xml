@@ -1,0 +1,33 @@
+<component name="ProjectRunConfigurationManager">
+  
+  <!-- ── Attach Node.js Debugger to API ────────────────────── -->
+  <!--
+    HOW TO USE:
+    1. Start containers: make up
+    2. Run this config → IntelliJ attaches to port 9229
+    3. Set breakpoints in apps/api/src/**/*.ts
+    4. Breakpoints hit automatically on next API call
+  -->
+  <configuration 
+    default="false" 
+    name="🔴 Debug: Attach to API (Node.js)" 
+    type="NodeJSConfigurationType" 
+    factoryName="Attach to Node.js/Chrome">
+    <option name="host" value="localhost" />
+    <option name="port" value="9229" />
+    <option name="reconnect" value="true" />
+    <option name="reconnectDelay" value="2000" />
+    <option name="localRoots">
+      <list>
+        <option value="$PROJECT_DIR$/apps/api/src" />
+      </list>
+    </option>
+    <option name="remoteRoots">
+      <list>
+        <option value="/app/src" />
+      </list>
+    </option>
+    <method v="2" />
+  </configuration>
+
+</component>

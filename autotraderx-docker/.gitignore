@@ -1,0 +1,43 @@
+# ─── Secrets ─────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.*.local
+nginx/ssl/*.pem
+nginx/ssl/*.key
+nginx/ssl/*.crt
+
+# ─── Node ────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Next.js ─────────────────────────────────────────────────
+apps/web/.next/
+apps/web/out/
+
+# ─── NestJS ──────────────────────────────────────────────────
+apps/api/dist/
+
+# ─── Tests ───────────────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── Backups ─────────────────────────────────────────────────
+backups/*.gz
+backups/*.sql
+
+# ─── OS ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── IDE (keep .idea/ runConfigs but not workspace) ──────────
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+*.iml
+
+# ─── Logs ────────────────────────────────────────────────────
+logs/
+*.log

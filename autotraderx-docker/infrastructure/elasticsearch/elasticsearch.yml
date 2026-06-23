@@ -1,0 +1,16 @@
+# AutoTradeX — Elasticsearch Configuration
+cluster.name: autotraderx
+node.name: atx-node-1
+network.host: 0.0.0.0
+http.port: 9200
+discovery.type: single-node
+xpack.security.enabled: false
+xpack.security.http.ssl.enabled: false
+xpack.ml.enabled: false
+
+# Performance
+indices.memory.index_buffer_size: 20%
+thread_pool.write.queue_size: 1000
+
+# Logging
+logger.level: INFO

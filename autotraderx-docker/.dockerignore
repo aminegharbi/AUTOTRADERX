@@ -1,0 +1,54 @@
+# ═══════════════════════════════════════════════════════════════
+# .dockerignore — Exclude from Docker build context
+# ═══════════════════════════════════════════════════════════════
+
+# Dependencies (installed inside container)
+node_modules
+**/node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+.next
+dist
+build
+out
+
+# Dev / IDE files
+.git
+.gitignore
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Test files
+**/*.test.ts
+**/*.spec.ts
+**/__tests__
+coverage
+.nyc_output
+
+# Docs
+*.md
+docs/
+LICENSE
+
+# Docker files (already in build context — no need to copy)
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini

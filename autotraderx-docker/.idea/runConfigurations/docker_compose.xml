@@ -1,0 +1,54 @@
+<!-- ═══════════════════════════════════════════════════════════
+     AutoTradeX — IntelliJ IDEA Run Configurations
+     
+     INSTALLATION:
+     1. Copy this folder to: .idea/runConfigurations/
+        (or IntelliJ will import them automatically)
+     
+     These configs provide:
+     - Docker Compose up/down
+     - Node.js remote debugger (attach to port 9229)
+     - Database console connection
+     ═══════════════════════════════════════════════════════════ -->
+
+<component name="ProjectRunConfigurationManager">
+  
+  <!-- ── Docker Compose: Start All ─────────────────────────── -->
+  <configuration 
+    default="false" 
+    name="🐳 AutoTradeX: Start All" 
+    type="docker-compose-run" 
+    factoryName="docker-compose">
+    <deployment>
+      <settings>
+        <option name="sourceFilePath" value="docker-compose.yml" />
+        <option name="services">
+          <list>
+            <option value="postgres" />
+            <option value="redis" />
+            <option value="elasticsearch" />
+            <option value="api" />
+            <option value="web" />
+          </list>
+        </option>
+      </settings>
+    </deployment>
+    <method v="2" />
+  </configuration>
+
+  <!-- ── Docker Compose: Stop All ──────────────────────────── -->
+  <configuration 
+    default="false" 
+    name="🛑 AutoTradeX: Stop All" 
+    type="docker-compose-run" 
+    factoryName="docker-compose">
+    <deployment>
+      <settings>
+        <option name="sourceFilePath" value="docker-compose.yml" />
+        <option name="command" value="down" />
+      </settings>
+    </deployment>
+    <method v="2" />
+  </configuration>
+
+</component>

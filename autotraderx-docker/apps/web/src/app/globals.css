@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ═══════════════════════════════════════════════════════════════
+   Theme tokens — switch via [data-theme="light"|"dark"] on any
+   ancestor element. Default (no attribute) = LIGHT for clients.
+   ═══════════════════════════════════════════════════════════════ */
+
+:root,
+[data-theme='light'] {
+  --radius: 0.875rem;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Inter', system-ui, sans-serif;
+
+  /* Surfaces */
+  --canvas:        247 248 251;   /* #f7f8fb — page background */
+  --surface:       255 255 255;   /* #ffffff — cards            */
+  --surface-2:     244 246 250;   /* #f4f6fa — inputs           */
+  --surface-3:     236 239 245;   /* #ecf0f5 — hovers / chips   */
+  --surface-hover: 235 240 250;
+
+  /* Borders */
+  --border:        226 232 240;   /* slate-200                  */
+  --border-strong: 203 213 225;   /* slate-300                  */
+
+  /* Foreground */
+  --fg:            15 23 42;      /* slate-900                  */
+  --fg-muted:      100 116 139;   /* slate-500                  */
+  --fg-subtle:     148 163 184;   /* slate-400                  */
+  --fg-inverse:    255 255 255;
+
+  /* Shadows (subtle, premium) */
+  --shadow-soft: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 24px -12px rgba(15, 23, 42, 0.08);
+  --shadow-pop:  0 8px 32px -8px rgba(15, 23, 42, 0.18);
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  /* Surfaces */
+  --canvas:        7 7 16;        /* #070710                    */
+  --surface:       13 13 22;      /* #0d0d16                    */
+  --surface-2:     19 19 31;      /* #13131f                    */
+  --surface-3:     26 26 40;      /* #1a1a28                    */
+  --surface-hover: 28 28 44;
+
+  /* Borders */
+  --border:        38 38 56;
+  --border-strong: 60 60 80;
+
+  /* Foreground */
+  --fg:            255 255 255;
+  --fg-muted:      154 159 178;
+  --fg-subtle:     108 113 132;
+  --fg-inverse:    15 23 42;
+
+  /* Shadows (deeper for dark) */
+  --shadow-soft: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  --shadow-pop:  0 16px 48px -16px rgba(0, 0, 0, 0.8);
+
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-canvas text-fg antialiased;
+    font-family: var(--font-sans);
+    font-feature-settings: 'cv11', 'ss01', 'ss03';
+  }
+  ::selection {
+    background: rgba(85, 136, 255, 0.28);
+    color: rgb(var(--fg));
+  }
+  *:focus-visible {
+    @apply outline-none ring-2 ring-brand-400/60 ring-offset-2 rounded-md;
+    ring-offset-color: rgb(var(--canvas));
+  }
+
+  /* Custom scrollbar — theme aware */
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background: rgb(var(--border-strong) / 0.6);
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgb(var(--border-strong));
+    background-clip: padding-box;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-border rounded-2xl shadow-card;
+  }
+  .card-hover {
+    @apply transition-all duration-200 hover:border-border-strong hover:-translate-y-0.5;
+  }
+  [data-theme='dark'] .card-hover {
+    @apply hover:shadow-glow;
+  }
+
+  .input-base {
+    @apply w-full bg-surface-2 border border-border rounded-xl px-3.5 py-2.5 text-sm
+           text-fg placeholder:text-subtle outline-none transition-colors
+           focus:border-brand-400/60 focus:bg-surface focus:ring-2 focus:ring-brand-400/15;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium;
+  }
+
+  .text-gradient-brand {
+    @apply bg-gradient-to-r from-brand-500 via-brand-400 to-brand-600 bg-clip-text text-transparent;
+  }
+  .text-gradient-gold {
+    @apply bg-gradient-to-r from-gold-500 to-gold-600 bg-clip-text text-transparent;
+  }
+
+  /* Touch target helper for mobile (Apple HIG = 44, Material = 48) */
+  .tap {
+    @apply min-h-[44px] min-w-[44px];
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgb(var(--surface) / 0.78);
+    backdrop-filter: saturate(140%) blur(14px);
+    -webkit-backdrop-filter: saturate(140%) blur(14px);
+  }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; }
+
+  /* Hide vertical scrollbar but allow scroll (for horizontal chips) */
+  .scrollbar-thin::-webkit-scrollbar { height: 6px; }
+}
+
+

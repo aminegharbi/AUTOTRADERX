@@ -1,0 +1,13 @@
+{
+  "name": "atx-catalog-importer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Seeds vehicle_brands + vehicle_models from the curated Dubai catalog JSON.",
+  "main": "import-catalog.js",
+  "scripts": {
+    "import": "node import-catalog.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.5"
+  }
+}

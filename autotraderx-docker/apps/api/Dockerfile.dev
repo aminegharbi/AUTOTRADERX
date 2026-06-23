@@ -1,0 +1,33 @@
+# ═══════════════════════════════════════════════════════════════
+# AutoTradeX API — Dockerfile.dev (NestJS)
+# Hot reload with ts-node + nodemon
+# Node.js debugger on port 9229 for IntelliJ
+# ═══════════════════════════════════════════════════════════════
+
+FROM node:20-bullseye-slim
+
+# Install build tools (needed for some native npm packages)
+# Use Debian base to avoid Alpine apk TLS issues; apt is more reliable here.
+RUN set -eux \
+	&& apt-get update \
+	&& apt-get install -y --no-install-recommends python3 build-essential curl ca-certificates \
+	&& rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+# Install dependencies first (cached layer)
+COPY package*.json ./
+# Use `npm install` because no package-lock.json is committed in this repo.
+RUN npm install --no-audit --no-fund
+
+# Copy source (overridden by volume mount in dev)
+COPY . .
+
+# Auto-reinstall deps if package.json changes (handles stale node_modules volume)
+COPY docker-entrypoint.sh /usr/local/bin/dev-entrypoint.sh
+RUN chmod +x /usr/local/bin/dev-entrypoint.sh
+
+EXPOSE 4000 9229
+
+# Start with hot reload + debugger
+CMD ["/usr/local/bin/dev-entrypoint.sh"]

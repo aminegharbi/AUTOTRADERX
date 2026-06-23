@@ -1,0 +1,17 @@
+<component name="DataSourceManagerImpl" format="xml" multifile-model="true">
+  <data-source 
+    source="LOCAL" 
+    name="AutoTradeX PostgreSQL (Docker)" 
+    uuid="atx-postgres-dev">
+    <driver-ref>postgresql</driver-ref>
+    <jdbc-driver>org.postgresql.Driver</jdbc-driver>
+    <jdbc-url>jdbc:postgresql://localhost:5432/autotraderx</jdbc-url>
+    <working-dir>$ProjectFileDir$</working-dir>
+    <user-name>atx</user-name>
+    <!-- Password stored in IDE keychain — set via IntelliJ DB panel -->
+    <default-schemas>
+      <schema>public</schema>
+    </default-schemas>
+    <auto-commit>true</auto-commit>
+  </data-source>
+</component>

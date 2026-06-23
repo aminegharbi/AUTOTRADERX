@@ -1,0 +1,6504 @@
+{
+  "metadata": {
+    "title": "Dubai/Export Market — Vehicle Model Catalog",
+    "generated_at": "2026-06-18",
+    "scope": "20 marques les plus populaires sur le marché Dubai/export (GCC + Afrique + Asie du Sud)",
+    "note": "Spécifications de référence constructeur pour les générations/trims les plus vendus sur le marché DUCAMZ/JAFZA 2020-2026. Utilisable comme table de référence pour l'AI vision matching et la validation des fiches véhicule.",
+    "total_brands": 44,
+    "total_models": 136,
+    "units": {
+      "engine_displacement": "cc",
+      "power": "hp",
+      "torque": "Nm",
+      "fuel_consumption": "L/100km combined",
+      "dimensions": "mm",
+      "weight": "kg"
+    },
+    "total_trims_approx": 358,
+    "total_engine_variants": 167,
+    "chinese_brands_count": 23,
+    "chinese_brands_note": "22 marques chinoises ajoutées — couvre tous les groupes majeurs présents en UAE en 2026: BYD Group (BYD, Denza, Yangwang), Chery Group (Chery, Jetour, Exeed, Jaecoo), Geely Holding (Geely, Zeekr), SAIC (MG), Changan Group (Changan, Deepal, Avatr), GWM (Haval, Tank, WEY, GWM Poer), plus BAIC, GAC, Hongqi (FAW), Nio, XPeng, JAC, Isuzu-adjacent commercial brands."
+  },
+  "brands": [
+    {
+      "brand": "Toyota",
+      "country_origin": "Japan",
+      "market_position": "Volume leader — #1 export brand from Dubai",
+      "models": [
+        {
+          "model": "Land Cruiser",
+          "segment": "Full-size SUV",
+          "body_type": "suv",
+          "years_available": "2021-2026",
+          "generations": [
+            "LC300 (J300)"
+          ],
+          "trims": [
+            "GX",
+            "GXR",
+            "VX",
+            "VX-R",
+            "GR Sport",
+            "ZX"
+          ],
+          "engines": [
+            {
+              "name": "3.3L Twin-Turbo Diesel V6",
+              "displacement_cc": 3346,
+              "power_hp": 309,
+              "torque_nm": 700,
+              "fuel": "diesel"
+            },
+            {
+              "name": "3.5L Twin-Turbo Petrol V6",
+              "displacement_cc": 3445,
+              "power_hp": 409,
+              "torque_nm": 650,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "10-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4985,
+            "width": 1980,
+            "height": 1925,
+            "wheelbase": 2850
+          },
+          "seats": [
+            5,
+            7,
+            8
+          ],
+          "fuel_types": [
+            "petrol",
+            "diesel"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Land Cruiser Prado",
+          "segment": "Mid-size SUV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "J250"
+          ],
+          "trims": [
+            "TX",
+            "TX-L",
+            "VX",
+            "VX-R"
+          ],
+          "engines": [
+            {
+              "name": "2.8L Turbo Diesel I4",
+              "displacement_cc": 2755,
+              "power_hp": 204,
+              "torque_nm": 500,
+              "fuel": "diesel"
+            },
+            {
+              "name": "2.7L Petrol I4",
+              "displacement_cc": 2693,
+              "power_hp": 163,
+              "torque_nm": 246,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4925,
+            "width": 1980,
+            "height": 1925,
+            "wheelbase": 2850
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol",
+            "diesel"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Hilux",
+          "segment": "Pickup",
+          "body_type": "pickup",
+          "years_available": "2020-2026",
+          "generations": [
+            "AN120/130 facelift"
+          ],
+          "trims": [
+            "Single Cab",
+            "Double Cab GLX",
+            "Double Cab Adventure",
+            "GR Sport"
+          ],
+          "engines": [
+            {
+              "name": "2.7L Petrol I4",
+              "displacement_cc": 2694,
+              "power_hp": 166,
+              "torque_nm": 245,
+              "fuel": "petrol"
+            },
+            {
+              "name": "2.8L Turbo Diesel I4",
+              "displacement_cc": 2755,
+              "power_hp": 204,
+              "torque_nm": 500,
+              "fuel": "diesel"
+            },
+            {
+              "name": "4.0L Petrol V6",
+              "displacement_cc": 3956,
+              "power_hp": 241,
+              "torque_nm": 376,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "manual",
+            "automatic"
+          ],
+          "drive_types": [
+            "4x2",
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 5325,
+            "width": 1900,
+            "height": 1815,
+            "wheelbase": 3085
+          },
+          "seats": [
+            2,
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "diesel"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Fortuner",
+          "segment": "Mid-size SUV",
+          "body_type": "suv",
+          "years_available": "2021-2026",
+          "generations": [
+            "AN160 facelift"
+          ],
+          "trims": [
+            "GX",
+            "GXR",
+            "VX",
+            "GR Sport"
+          ],
+          "engines": [
+            {
+              "name": "2.7L Petrol I4",
+              "displacement_cc": 2694,
+              "power_hp": 166,
+              "torque_nm": 245,
+              "fuel": "petrol"
+            },
+            {
+              "name": "2.8L Turbo Diesel I4",
+              "displacement_cc": 2755,
+              "power_hp": 204,
+              "torque_nm": 500,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "automatic"
+          ],
+          "drive_types": [
+            "4x2",
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 4795,
+            "width": 1855,
+            "height": 1835,
+            "wheelbase": 2745
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol",
+            "diesel"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Camry",
+          "segment": "Mid-size sedan",
+          "body_type": "sedan",
+          "years_available": "2018-2026",
+          "generations": [
+            "XV70"
+          ],
+          "trims": [
+            "LE",
+            "SE",
+            "Limited",
+            "GR Sport"
+          ],
+          "engines": [
+            {
+              "name": "2.5L Petrol I4",
+              "displacement_cc": 2487,
+              "power_hp": 203,
+              "torque_nm": 247,
+              "fuel": "petrol"
+            },
+            {
+              "name": "3.5L Petrol V6",
+              "displacement_cc": 3456,
+              "power_hp": 301,
+              "torque_nm": 362,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4885,
+            "width": 1840,
+            "height": 1445,
+            "wheelbase": 2825
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Corolla",
+          "segment": "Compact sedan",
+          "body_type": "sedan",
+          "years_available": "2020-2026",
+          "generations": [
+            "E210"
+          ],
+          "trims": [
+            "L",
+            "LE",
+            "SE",
+            "GLi"
+          ],
+          "engines": [
+            {
+              "name": "1.6L Petrol I4",
+              "displacement_cc": 1598,
+              "power_hp": 122,
+              "torque_nm": 154,
+              "fuel": "petrol"
+            },
+            {
+              "name": "2.0L Petrol I4",
+              "displacement_cc": 1987,
+              "power_hp": 169,
+              "torque_nm": 200,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4630,
+            "width": 1780,
+            "height": 1435,
+            "wheelbase": 2700
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "RAV4",
+          "segment": "Compact SUV/Crossover",
+          "body_type": "suv_crossover",
+          "years_available": "2019-2026",
+          "generations": [
+            "XA50"
+          ],
+          "trims": [
+            "LE",
+            "Adventure",
+            "Limited",
+            "Hybrid AWD"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Petrol I4",
+              "displacement_cc": 1987,
+              "power_hp": 173,
+              "torque_nm": 203,
+              "fuel": "petrol"
+            },
+            {
+              "name": "2.5L Hybrid I4",
+              "displacement_cc": 2487,
+              "power_hp": 219,
+              "torque_nm": 221,
+              "fuel": "hybrid"
+            }
+          ],
+          "transmission_options": [
+            "cvt",
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4600,
+            "width": 1855,
+            "height": 1685,
+            "wheelbase": 2690
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Yaris",
+          "segment": "Subcompact",
+          "body_type": "hatchback",
+          "years_available": "2020-2026",
+          "generations": [
+            "XP210"
+          ],
+          "trims": [
+            "L",
+            "SE",
+            "GLi"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Petrol I4",
+              "displacement_cc": 1496,
+              "power_hp": 107,
+              "torque_nm": 140,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4425,
+            "width": 1730,
+            "height": 1475,
+            "wheelbase": 2620
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Coaster",
+          "segment": "Bus",
+          "body_type": "van_passenger",
+          "years_available": "2018-2026",
+          "generations": [
+            "B series facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Deluxe"
+          ],
+          "engines": [
+            {
+              "name": "4.2L Diesel I6",
+              "displacement_cc": 4164,
+              "power_hp": 145,
+              "torque_nm": 380,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "manual",
+            "automatic"
+          ],
+          "drive_types": [
+            "rwd"
+          ],
+          "dimensions_mm": {
+            "length": 6990,
+            "width": 2080,
+            "height": 2620,
+            "wheelbase": 3935
+          },
+          "seats": [
+            23,
+            30
+          ],
+          "fuel_types": [
+            "diesel"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Lexus",
+      "country_origin": "Japan",
+      "market_position": "Premium leader in GCC luxury SUV segment",
+      "models": [
+        {
+          "model": "LX600",
+          "segment": "Full-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "J300-based"
+          ],
+          "trims": [
+            "Base",
+            "Premium",
+            "Black Edition",
+            "Ultra Luxury",
+            "F Sport"
+          ],
+          "engines": [
+            {
+              "name": "3.5L Twin-Turbo V6",
+              "displacement_cc": 3445,
+              "power_hp": 409,
+              "torque_nm": 650,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "10-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 5000,
+            "width": 1990,
+            "height": 1955,
+            "wheelbase": 2850
+          },
+          "seats": [
+            4,
+            7,
+            8
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "GX550",
+          "segment": "Mid-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "J250-based"
+          ],
+          "trims": [
+            "Premium",
+            "Premium+",
+            "Overtrail",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "3.4L Twin-Turbo V6",
+              "displacement_cc": 3445,
+              "power_hp": 349,
+              "torque_nm": 650,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4965,
+            "width": 1980,
+            "height": 1925,
+            "wheelbase": 2850
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "ES350",
+          "segment": "Executive sedan",
+          "body_type": "sedan",
+          "years_available": "2019-2026",
+          "generations": [
+            "XZ10"
+          ],
+          "trims": [
+            "Base",
+            "F Sport"
+          ],
+          "engines": [
+            {
+              "name": "3.5L Petrol V6",
+              "displacement_cc": 3456,
+              "power_hp": 302,
+              "torque_nm": 362,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4975,
+            "width": 1865,
+            "height": 1445,
+            "wheelbase": 2870
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "RX350",
+          "segment": "Mid-size luxury SUV/Crossover",
+          "body_type": "suv_crossover",
+          "years_available": "2023-2026",
+          "generations": [
+            "AL30"
+          ],
+          "trims": [
+            "Base",
+            "F Sport",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "2.4L Turbo I4",
+              "displacement_cc": 2393,
+              "power_hp": 275,
+              "torque_nm": 430,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4890,
+            "width": 1920,
+            "height": 1695,
+            "wheelbase": 2850
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Nissan",
+      "country_origin": "Japan",
+      "market_position": "Strong in pickup/SUV export segment",
+      "models": [
+        {
+          "model": "Patrol",
+          "segment": "Full-size SUV",
+          "body_type": "suv",
+          "years_available": "2020-2026",
+          "generations": [
+            "Y62"
+          ],
+          "trims": [
+            "XE",
+            "SE",
+            "LE",
+            "Nismo",
+            "Platinum"
+          ],
+          "engines": [
+            {
+              "name": "5.6L Petrol V8",
+              "displacement_cc": 5552,
+              "power_hp": 400,
+              "torque_nm": 560,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 5165,
+            "width": 1995,
+            "height": 1940,
+            "wheelbase": 3075
+          },
+          "seats": [
+            7,
+            8
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Patrol Super Safari",
+          "segment": "Full-size SUV (Y61 legacy)",
+          "body_type": "suv",
+          "years_available": "2018-2024",
+          "generations": [
+            "Y61"
+          ],
+          "trims": [
+            "GL",
+            "SE"
+          ],
+          "engines": [
+            {
+              "name": "4.8L Petrol I6",
+              "displacement_cc": 4799,
+              "power_hp": 275,
+              "torque_nm": 451,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 5075,
+            "width": 1840,
+            "height": 1940,
+            "wheelbase": 2850
+          },
+          "seats": [
+            8
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "X-Trail",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "T33"
+          ],
+          "trims": [
+            "S",
+            "SV",
+            "SL"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo VC-T I3",
+              "displacement_cc": 1497,
+              "power_hp": 201,
+              "torque_nm": 300,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4680,
+            "width": 1840,
+            "height": 1725,
+            "wheelbase": 2705
+          },
+          "seats": [
+            5,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Navara",
+          "segment": "Pickup",
+          "body_type": "pickup",
+          "years_available": "2021-2026",
+          "generations": [
+            "D23 facelift"
+          ],
+          "trims": [
+            "S",
+            "SV",
+            "Pro-4X"
+          ],
+          "engines": [
+            {
+              "name": "2.3L Twin-Turbo Diesel I4",
+              "displacement_cc": 2298,
+              "power_hp": 190,
+              "torque_nm": 450,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "manual",
+            "automatic"
+          ],
+          "drive_types": [
+            "4x2",
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 5255,
+            "width": 1850,
+            "height": 1855,
+            "wheelbase": 3150
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "diesel"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Sunny",
+          "segment": "Compact sedan",
+          "body_type": "sedan",
+          "years_available": "2020-2026",
+          "generations": [
+            "N17"
+          ],
+          "trims": [
+            "S",
+            "SV"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Petrol I4",
+              "displacement_cc": 1498,
+              "power_hp": 99,
+              "torque_nm": 134,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4425,
+            "width": 1695,
+            "height": 1500,
+            "wheelbase": 2600
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Land Rover",
+      "country_origin": "United Kingdom",
+      "market_position": "Premium SUV segment, strong UK/US-spec export demand",
+      "models": [
+        {
+          "model": "Range Rover",
+          "segment": "Full-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "L460"
+          ],
+          "trims": [
+            "SE",
+            "HSE",
+            "Autobiography",
+            "SV"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Mild-Hybrid I6",
+              "displacement_cc": 2996,
+              "power_hp": 400,
+              "torque_nm": 550,
+              "fuel": "petrol"
+            },
+            {
+              "name": "4.4L Twin-Turbo V8",
+              "displacement_cc": 4395,
+              "power_hp": 530,
+              "torque_nm": 750,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 5052,
+            "width": 2209,
+            "height": 1870,
+            "wheelbase": 2997
+          },
+          "seats": [
+            4,
+            5,
+            7
+          ],
+          "fuel_types": [
+            "petrol",
+            "diesel",
+            "phev"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": false
+        },
+        {
+          "model": "Range Rover Sport",
+          "segment": "Mid-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "L461"
+          ],
+          "trims": [
+            "SE",
+            "HSE",
+            "Autobiography",
+            "SV"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Mild-Hybrid I6",
+              "displacement_cc": 2996,
+              "power_hp": 400,
+              "torque_nm": 550,
+              "fuel": "petrol"
+            },
+            {
+              "name": "4.4L Twin-Turbo V8",
+              "displacement_cc": 4395,
+              "power_hp": 530,
+              "torque_nm": 750,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4946,
+            "width": 2208,
+            "height": 1820,
+            "wheelbase": 2997
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "phev"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": false
+        },
+        {
+          "model": "Defender",
+          "segment": "Off-road SUV",
+          "body_type": "suv",
+          "years_available": "2020-2026",
+          "generations": [
+            "L663"
+          ],
+          "trims": [
+            "90 (3-door)",
+            "110 (5-door)",
+            "130",
+            "X-Dynamic"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Turbo I6",
+              "displacement_cc": 2996,
+              "power_hp": 400,
+              "torque_nm": 550,
+              "fuel": "petrol"
+            },
+            {
+              "name": "5.0L V8",
+              "displacement_cc": 5000,
+              "power_hp": 525,
+              "torque_nm": 625,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4758,
+            "width": 2008,
+            "height": 1967,
+            "wheelbase": 2587
+          },
+          "seats": [
+            5,
+            6,
+            8
+          ],
+          "fuel_types": [
+            "petrol",
+            "diesel"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": false
+        }
+      ]
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "country_origin": "Germany",
+      "market_position": "Top luxury sedan/SUV export brand, strong CIS/Africa demand",
+      "models": [
+        {
+          "model": "G-Class (G63 AMG)",
+          "segment": "Off-road luxury SUV",
+          "body_type": "suv",
+          "years_available": "2019-2026",
+          "generations": [
+            "W463"
+          ],
+          "trims": [
+            "G500",
+            "G63 AMG"
+          ],
+          "engines": [
+            {
+              "name": "4.0L Twin-Turbo V8",
+              "displacement_cc": 3982,
+              "power_hp": 421,
+              "torque_nm": 610,
+              "fuel": "petrol"
+            },
+            {
+              "name": "4.0L Twin-Turbo V8 AMG",
+              "displacement_cc": 3982,
+              "power_hp": 585,
+              "torque_nm": 850,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "9-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4660,
+            "width": 1985,
+            "height": 1969,
+            "wheelbase": 2890
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "S-Class",
+          "segment": "Full-size luxury sedan",
+          "body_type": "sedan",
+          "years_available": "2021-2026",
+          "generations": [
+            "W223"
+          ],
+          "trims": [
+            "S450",
+            "S500",
+            "S580",
+            "Maybach"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Turbo I6",
+              "displacement_cc": 2999,
+              "power_hp": 367,
+              "torque_nm": 500,
+              "fuel": "petrol"
+            },
+            {
+              "name": "4.0L Twin-Turbo V8",
+              "displacement_cc": 3982,
+              "power_hp": 503,
+              "torque_nm": 700,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "9-speed automatic"
+          ],
+          "drive_types": [
+            "rwd",
+            "4matic"
+          ],
+          "dimensions_mm": {
+            "length": 5289,
+            "width": 1954,
+            "height": 1503,
+            "wheelbase": 3216
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "phev"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "E-Class",
+          "segment": "Executive sedan",
+          "body_type": "sedan",
+          "years_available": "2024-2026",
+          "generations": [
+            "W214"
+          ],
+          "trims": [
+            "E200",
+            "E300",
+            "E450 4MATIC"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1999,
+              "power_hp": 204,
+              "torque_nm": 320,
+              "fuel": "petrol"
+            },
+            {
+              "name": "3.0L Turbo I6",
+              "displacement_cc": 2999,
+              "power_hp": 381,
+              "torque_nm": 500,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "9-speed automatic"
+          ],
+          "drive_types": [
+            "rwd",
+            "4matic"
+          ],
+          "dimensions_mm": {
+            "length": 5051,
+            "width": 1880,
+            "height": 1468,
+            "wheelbase": 2961
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "C-Class",
+          "segment": "Compact executive sedan",
+          "body_type": "sedan",
+          "years_available": "2022-2026",
+          "generations": [
+            "W206"
+          ],
+          "trims": [
+            "C200",
+            "C300"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1999,
+              "power_hp": 204,
+              "torque_nm": 300,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "9-speed automatic"
+          ],
+          "drive_types": [
+            "rwd"
+          ],
+          "dimensions_mm": {
+            "length": 4751,
+            "width": 1820,
+            "height": 1437,
+            "wheelbase": 2865
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "GLE",
+          "segment": "Mid-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "W167"
+          ],
+          "trims": [
+            "GLE350",
+            "GLE450",
+            "GLE63 AMG"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1991,
+              "power_hp": 255,
+              "torque_nm": 400,
+              "fuel": "petrol"
+            },
+            {
+              "name": "3.0L Turbo I6",
+              "displacement_cc": 2999,
+              "power_hp": 381,
+              "torque_nm": 500,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "9-speed automatic"
+          ],
+          "drive_types": [
+            "4matic"
+          ],
+          "dimensions_mm": {
+            "length": 4924,
+            "width": 2078,
+            "height": 1804,
+            "wheelbase": 2995
+          },
+          "seats": [
+            5,
+            7
+          ],
+          "fuel_types": [
+            "petrol",
+            "phev"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "country_origin": "Germany",
+      "market_position": "Strong sedan/SUV export brand",
+      "models": [
+        {
+          "model": "X5",
+          "segment": "Mid-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "G05 LCI"
+          ],
+          "trims": [
+            "xDrive40i",
+            "xDrive50e",
+            "M60i"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Turbo I6",
+              "displacement_cc": 2998,
+              "power_hp": 375,
+              "torque_nm": 530,
+              "fuel": "petrol"
+            },
+            {
+              "name": "4.4L Twin-Turbo V8",
+              "displacement_cc": 4395,
+              "power_hp": 530,
+              "torque_nm": 750,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4935,
+            "width": 2004,
+            "height": 1765,
+            "wheelbase": 2975
+          },
+          "seats": [
+            5,
+            7
+          ],
+          "fuel_types": [
+            "petrol",
+            "phev"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "X7",
+          "segment": "Full-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "G07 LCI"
+          ],
+          "trims": [
+            "xDrive40i",
+            "M60i"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Turbo I6",
+              "displacement_cc": 2998,
+              "power_hp": 375,
+              "torque_nm": 530,
+              "fuel": "petrol"
+            },
+            {
+              "name": "4.4L Twin-Turbo V8",
+              "displacement_cc": 4395,
+              "power_hp": 530,
+              "torque_nm": 750,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5181,
+            "width": 2000,
+            "height": 1805,
+            "wheelbase": 3105
+          },
+          "seats": [
+            6,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "5 Series",
+          "segment": "Executive sedan",
+          "body_type": "sedan",
+          "years_available": "2024-2026",
+          "generations": [
+            "G60"
+          ],
+          "trims": [
+            "520i",
+            "530i",
+            "i5 (electric)"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 208,
+              "torque_nm": 330,
+              "fuel": "petrol"
+            },
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 601,
+              "torque_nm": 795,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5060,
+            "width": 1900,
+            "height": 1515,
+            "wheelbase": 2995
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "electric"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "3 Series",
+          "segment": "Compact executive sedan",
+          "body_type": "sedan",
+          "years_available": "2023-2026",
+          "generations": [
+            "G20 LCI"
+          ],
+          "trims": [
+            "320i",
+            "330i",
+            "M340i"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 258,
+              "torque_nm": 400,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4719,
+            "width": 1827,
+            "height": 1442,
+            "wheelbase": 2851
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "country_origin": "South Korea",
+      "market_position": "Value leader, growing EV export demand",
+      "models": [
+        {
+          "model": "Tucson",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "NX4"
+          ],
+          "trims": [
+            "GL",
+            "GLS",
+            "Limited"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Petrol I4",
+              "displacement_cc": 1999,
+              "power_hp": 156,
+              "torque_nm": 192,
+              "fuel": "petrol"
+            },
+            {
+              "name": "2.5L Petrol I4",
+              "displacement_cc": 2497,
+              "power_hp": 191,
+              "torque_nm": 246,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "6-speed automatic",
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4630,
+            "width": 1865,
+            "height": 1665,
+            "wheelbase": 2755
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Santa Fe",
+          "segment": "Mid-size SUV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "MX5"
+          ],
+          "trims": [
+            "GLS",
+            "Calligraphy"
+          ],
+          "engines": [
+            {
+              "name": "2.5L Turbo Petrol I4",
+              "displacement_cc": 2497,
+              "power_hp": 281,
+              "torque_nm": 422,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4830,
+            "width": 1900,
+            "height": 1720,
+            "wheelbase": 2815
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Elantra",
+          "segment": "Compact sedan",
+          "body_type": "sedan",
+          "years_available": "2021-2026",
+          "generations": [
+            "CN7"
+          ],
+          "trims": [
+            "GL",
+            "GLS",
+            "N Line"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Petrol I4",
+              "displacement_cc": 1999,
+              "power_hp": 147,
+              "torque_nm": 179,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "ivt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4710,
+            "width": 1825,
+            "height": 1415,
+            "wheelbase": 2720
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Staria",
+          "segment": "Van/MPV",
+          "body_type": "van_passenger",
+          "years_available": "2022-2026",
+          "generations": [
+            "US4"
+          ],
+          "trims": [
+            "GL",
+            "Premium",
+            "Signature"
+          ],
+          "engines": [
+            {
+              "name": "2.2L Turbo Diesel I4",
+              "displacement_cc": 2199,
+              "power_hp": 177,
+              "torque_nm": 431,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5253,
+            "width": 1995,
+            "height": 1990,
+            "wheelbase": 3273
+          },
+          "seats": [
+            9,
+            11
+          ],
+          "fuel_types": [
+            "diesel",
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "country_origin": "South Korea",
+      "market_position": "Value SUV/sedan export brand",
+      "models": [
+        {
+          "model": "Sportage",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "NQ5"
+          ],
+          "trims": [
+            "LX",
+            "EX",
+            "GT-Line"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Petrol I4",
+              "displacement_cc": 1999,
+              "power_hp": 156,
+              "torque_nm": 192,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "6-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4660,
+            "width": 1865,
+            "height": 1680,
+            "wheelbase": 2755
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Sorento",
+          "segment": "Mid-size SUV",
+          "body_type": "suv",
+          "years_available": "2021-2026",
+          "generations": [
+            "MQ4"
+          ],
+          "trims": [
+            "LX",
+            "EX",
+            "SX"
+          ],
+          "engines": [
+            {
+              "name": "2.5L Petrol I4",
+              "displacement_cc": 2497,
+              "power_hp": 191,
+              "torque_nm": 246,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4810,
+            "width": 1900,
+            "height": 1700,
+            "wheelbase": 2815
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "K5 / Optima",
+          "segment": "Mid-size sedan",
+          "body_type": "sedan",
+          "years_available": "2021-2026",
+          "generations": [
+            "DL3"
+          ],
+          "trims": [
+            "LX",
+            "EX",
+            "GT-Line"
+          ],
+          "engines": [
+            {
+              "name": "2.5L Petrol I4",
+              "displacement_cc": 2497,
+              "power_hp": 191,
+              "torque_nm": 246,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4905,
+            "width": 1860,
+            "height": 1445,
+            "wheelbase": 2850
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Mitsubishi",
+      "country_origin": "Japan",
+      "market_position": "Pickup/4x4 export specialist (Africa, South Asia)",
+      "models": [
+        {
+          "model": "Pajero",
+          "segment": "Full-size SUV",
+          "body_type": "suv",
+          "years_available": "2020-2025",
+          "generations": [
+            "4th Gen facelift"
+          ],
+          "trims": [
+            "GLS",
+            "Sport",
+            "Exceed"
+          ],
+          "engines": [
+            {
+              "name": "3.8L Petrol V6",
+              "displacement_cc": 3828,
+              "power_hp": 250,
+              "torque_nm": 351,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "5-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4900,
+            "width": 1875,
+            "height": 1870,
+            "wheelbase": 2780
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol",
+            "diesel"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "L200 / Triton",
+          "segment": "Pickup",
+          "body_type": "pickup",
+          "years_available": "2024-2026",
+          "generations": [
+            "6th Gen"
+          ],
+          "trims": [
+            "GL",
+            "GLS",
+            "Athlete"
+          ],
+          "engines": [
+            {
+              "name": "2.4L Turbo Diesel I4",
+              "displacement_cc": 2442,
+              "power_hp": 204,
+              "torque_nm": 470,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "6-speed automatic"
+          ],
+          "drive_types": [
+            "4x2",
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 5320,
+            "width": 1865,
+            "height": 1795,
+            "wheelbase": 3130
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "diesel"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Pajero Sport",
+          "segment": "Mid-size SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "QF facelift"
+          ],
+          "trims": [
+            "GLS",
+            "Exceed"
+          ],
+          "engines": [
+            {
+              "name": "2.4L Turbo Diesel I4",
+              "displacement_cc": 2442,
+              "power_hp": 181,
+              "torque_nm": 430,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4825,
+            "width": 1815,
+            "height": 1805,
+            "wheelbase": 2800
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "diesel"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Ford",
+      "country_origin": "USA",
+      "market_position": "Commercial/pickup export, growing GCC presence",
+      "models": [
+        {
+          "model": "Ranger",
+          "segment": "Pickup",
+          "body_type": "pickup",
+          "years_available": "2023-2026",
+          "generations": [
+            "P703"
+          ],
+          "trims": [
+            "XL",
+            "XLT",
+            "Wildtrak",
+            "Raptor"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo Diesel I4",
+              "displacement_cc": 1996,
+              "power_hp": 170,
+              "torque_nm": 405,
+              "fuel": "diesel"
+            },
+            {
+              "name": "3.0L Twin-Turbo Diesel V6 (Raptor)",
+              "displacement_cc": 2956,
+              "power_hp": 392,
+              "torque_nm": 583,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "10-speed automatic"
+          ],
+          "drive_types": [
+            "4x2",
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 5370,
+            "width": 1918,
+            "height": 1884,
+            "wheelbase": 3270
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "diesel",
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Explorer",
+          "segment": "Mid-size SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "U625"
+          ],
+          "trims": [
+            "XLT",
+            "Limited",
+            "ST"
+          ],
+          "engines": [
+            {
+              "name": "2.3L Turbo I4",
+              "displacement_cc": 2261,
+              "power_hp": 300,
+              "torque_nm": 420,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "10-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5050,
+            "width": 2004,
+            "height": 1778,
+            "wheelbase": 3025
+          },
+          "seats": [
+            6,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "F-150",
+          "segment": "Full-size pickup",
+          "body_type": "pickup",
+          "years_available": "2021-2026",
+          "generations": [
+            "14th Gen"
+          ],
+          "trims": [
+            "XL",
+            "XLT",
+            "Lariat",
+            "Raptor"
+          ],
+          "engines": [
+            {
+              "name": "3.5L Twin-Turbo EcoBoost V6",
+              "displacement_cc": 3496,
+              "power_hp": 400,
+              "torque_nm": 678,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "10-speed automatic"
+          ],
+          "drive_types": [
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 5890,
+            "width": 2029,
+            "height": 1981,
+            "wheelbase": 3683
+          },
+          "seats": [
+            5,
+            6
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": false
+        }
+      ]
+    },
+    {
+      "brand": "Chevrolet",
+      "country_origin": "USA",
+      "market_position": "Fleet/commercial export, GCC popular",
+      "models": [
+        {
+          "model": "Tahoe",
+          "segment": "Full-size SUV",
+          "body_type": "suv",
+          "years_available": "2021-2026",
+          "generations": [
+            "T1XX"
+          ],
+          "trims": [
+            "LS",
+            "LT",
+            "Premier",
+            "High Country"
+          ],
+          "engines": [
+            {
+              "name": "5.3L V8",
+              "displacement_cc": 5328,
+              "power_hp": 355,
+              "torque_nm": 521,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "10-speed automatic"
+          ],
+          "drive_types": [
+            "rwd",
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 5350,
+            "width": 2060,
+            "height": 1922,
+            "wheelbase": 3071
+          },
+          "seats": [
+            7,
+            8,
+            9
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": false
+        },
+        {
+          "model": "Suburban",
+          "segment": "Full-size SUV (extended)",
+          "body_type": "suv",
+          "years_available": "2021-2026",
+          "generations": [
+            "T1XX"
+          ],
+          "trims": [
+            "LS",
+            "LT",
+            "Premier"
+          ],
+          "engines": [
+            {
+              "name": "5.3L V8",
+              "displacement_cc": 5328,
+              "power_hp": 355,
+              "torque_nm": 521,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "10-speed automatic"
+          ],
+          "drive_types": [
+            "rwd",
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 5740,
+            "width": 2060,
+            "height": 1922,
+            "wheelbase": 3954
+          },
+          "seats": [
+            7,
+            8,
+            9
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": false
+        },
+        {
+          "model": "Silverado",
+          "segment": "Full-size pickup",
+          "body_type": "pickup",
+          "years_available": "2022-2026",
+          "generations": [
+            "T1XX"
+          ],
+          "trims": [
+            "WT",
+            "LT",
+            "Z71",
+            "High Country"
+          ],
+          "engines": [
+            {
+              "name": "5.3L V8",
+              "displacement_cc": 5328,
+              "power_hp": 355,
+              "torque_nm": 521,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "10-speed automatic"
+          ],
+          "drive_types": [
+            "4x2",
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 5890,
+            "width": 2065,
+            "height": 1923,
+            "wheelbase": 3745
+          },
+          "seats": [
+            5,
+            6
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": false
+        }
+      ]
+    },
+    {
+      "brand": "GMC",
+      "country_origin": "USA",
+      "market_position": "Premium full-size SUV/pickup, GCC luxury fleet",
+      "models": [
+        {
+          "model": "Yukon",
+          "segment": "Full-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2021-2026",
+          "generations": [
+            "T1XX"
+          ],
+          "trims": [
+            "SLE",
+            "SLT",
+            "Denali",
+            "AT4"
+          ],
+          "engines": [
+            {
+              "name": "6.2L V8",
+              "displacement_cc": 6162,
+              "power_hp": 420,
+              "torque_nm": 624,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "10-speed automatic"
+          ],
+          "drive_types": [
+            "rwd",
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 5360,
+            "width": 2060,
+            "height": 1923,
+            "wheelbase": 3071
+          },
+          "seats": [
+            7,
+            8,
+            9
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": false
+        },
+        {
+          "model": "Sierra",
+          "segment": "Full-size pickup",
+          "body_type": "pickup",
+          "years_available": "2022-2026",
+          "generations": [
+            "T1XX"
+          ],
+          "trims": [
+            "SLE",
+            "SLT",
+            "Denali",
+            "AT4"
+          ],
+          "engines": [
+            {
+              "name": "6.2L V8",
+              "displacement_cc": 6162,
+              "power_hp": 420,
+              "torque_nm": 624,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "10-speed automatic"
+          ],
+          "drive_types": [
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 5890,
+            "width": 2065,
+            "height": 1923,
+            "wheelbase": 3745
+          },
+          "seats": [
+            5,
+            6
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": false
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "country_origin": "Japan",
+      "market_position": "Reliable sedan/SUV, moderate export demand",
+      "models": [
+        {
+          "model": "CR-V",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "RS6"
+          ],
+          "trims": [
+            "LX",
+            "EX",
+            "EX-L",
+            "Touring"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1498,
+              "power_hp": 190,
+              "torque_nm": 243,
+              "fuel": "petrol"
+            },
+            {
+              "name": "2.0L Hybrid I4",
+              "displacement_cc": 1993,
+              "power_hp": 204,
+              "torque_nm": 335,
+              "fuel": "hybrid"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4694,
+            "width": 1866,
+            "height": 1689,
+            "wheelbase": 2700
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Accord",
+          "segment": "Mid-size sedan",
+          "body_type": "sedan",
+          "years_available": "2023-2026",
+          "generations": [
+            "CV3"
+          ],
+          "trims": [
+            "LX",
+            "EX",
+            "Touring"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1498,
+              "power_hp": 192,
+              "torque_nm": 260,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4971,
+            "width": 1862,
+            "height": 1450,
+            "wheelbase": 2830
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Civic",
+          "segment": "Compact sedan",
+          "body_type": "sedan",
+          "years_available": "2022-2026",
+          "generations": [
+            "FE/FL"
+          ],
+          "trims": [
+            "LX",
+            "EX",
+            "Sport",
+            "Type R"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Petrol I4",
+              "displacement_cc": 1996,
+              "power_hp": 158,
+              "torque_nm": 187,
+              "fuel": "petrol"
+            },
+            {
+              "name": "2.0L Turbo Type R",
+              "displacement_cc": 1996,
+              "power_hp": 315,
+              "torque_nm": 420,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt",
+            "6-speed manual"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4674,
+            "width": 1802,
+            "height": 1415,
+            "wheelbase": 2735
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "country_origin": "Germany",
+      "market_position": "Growing SUV demand in GCC",
+      "models": [
+        {
+          "model": "Teramont / Atlas",
+          "segment": "Full-size SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "CA1"
+          ],
+          "trims": [
+            "Trendline",
+            "Comfortline",
+            "Highline"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1984,
+              "power_hp": 220,
+              "torque_nm": 350,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "4motion"
+          ],
+          "dimensions_mm": {
+            "length": 5039,
+            "width": 1989,
+            "height": 1773,
+            "wheelbase": 2980
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Tiguan",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "AD1"
+          ],
+          "trims": [
+            "Trendline",
+            "Comfortline",
+            "R-Line"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1984,
+              "power_hp": 184,
+              "torque_nm": 320,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "4motion"
+          ],
+          "dimensions_mm": {
+            "length": 4509,
+            "width": 1839,
+            "height": 1675,
+            "wheelbase": 2680
+          },
+          "seats": [
+            5,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Porsche",
+      "country_origin": "Germany",
+      "market_position": "Top luxury sport/SUV export brand",
+      "models": [
+        {
+          "model": "Cayenne",
+          "segment": "Mid-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "E3 facelift"
+          ],
+          "trims": [
+            "Base",
+            "S",
+            "GTS",
+            "Turbo GT"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Turbo V6",
+              "displacement_cc": 2995,
+              "power_hp": 348,
+              "torque_nm": 500,
+              "fuel": "petrol"
+            },
+            {
+              "name": "4.0L Twin-Turbo V8 (Turbo GT)",
+              "displacement_cc": 3996,
+              "power_hp": 650,
+              "torque_nm": 850,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4931,
+            "width": 1983,
+            "height": 1696,
+            "wheelbase": 2895
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "phev"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Macan",
+          "segment": "Compact luxury SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "95B facelift"
+          ],
+          "trims": [
+            "Base",
+            "S",
+            "GTS"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1984,
+              "power_hp": 265,
+              "torque_nm": 400,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4731,
+            "width": 1923,
+            "height": 1624,
+            "wheelbase": 2807
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "electric"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "911",
+          "segment": "Sports coupe",
+          "body_type": "coupe",
+          "years_available": "2020-2026",
+          "generations": [
+            "992"
+          ],
+          "trims": [
+            "Carrera",
+            "Carrera S",
+            "Turbo",
+            "GT3"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Twin-Turbo Flat-6",
+              "displacement_cc": 2981,
+              "power_hp": 385,
+              "torque_nm": 450,
+              "fuel": "petrol"
+            },
+            {
+              "name": "3.7L Twin-Turbo Flat-6 (Turbo)",
+              "displacement_cc": 3745,
+              "power_hp": 580,
+              "torque_nm": 750,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed pdk"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4519,
+            "width": 1852,
+            "height": 1300,
+            "wheelbase": 2450
+          },
+          "seats": [
+            4
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Lamborghini",
+      "country_origin": "Italy",
+      "market_position": "Ultra-luxury, niche export (CIS, Asia)",
+      "models": [
+        {
+          "model": "Urus",
+          "segment": "Performance luxury SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "Urus S/Performante"
+          ],
+          "trims": [
+            "Urus S",
+            "Urus Performante"
+          ],
+          "engines": [
+            {
+              "name": "4.0L Twin-Turbo V8",
+              "displacement_cc": 3996,
+              "power_hp": 666,
+              "torque_nm": 850,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5112,
+            "width": 2016,
+            "height": 1638,
+            "wheelbase": 3003
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Huracan",
+          "segment": "Sports coupe",
+          "body_type": "coupe",
+          "years_available": "2020-2024",
+          "generations": [
+            "EVO/Tecnica"
+          ],
+          "trims": [
+            "EVO",
+            "Tecnica",
+            "STO"
+          ],
+          "engines": [
+            {
+              "name": "5.2L V10",
+              "displacement_cc": 5204,
+              "power_hp": 640,
+              "torque_nm": 600,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "awd",
+            "rwd"
+          ],
+          "dimensions_mm": {
+            "length": 4520,
+            "width": 1933,
+            "height": 1165,
+            "wheelbase": 2620
+          },
+          "seats": [
+            2
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Bentley",
+      "country_origin": "United Kingdom",
+      "market_position": "Ultra-luxury sedan/SUV, CIS/Asia export",
+      "models": [
+        {
+          "model": "Bentayga",
+          "segment": "Full-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "facelift"
+          ],
+          "trims": [
+            "Base",
+            "S",
+            "Azure",
+            "Speed"
+          ],
+          "engines": [
+            {
+              "name": "4.0L Twin-Turbo V8",
+              "displacement_cc": 3996,
+              "power_hp": 542,
+              "torque_nm": 770,
+              "fuel": "petrol"
+            },
+            {
+              "name": "6.0L W12 (Speed)",
+              "displacement_cc": 5950,
+              "power_hp": 626,
+              "torque_nm": 900,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5140,
+            "width": 1998,
+            "height": 1742,
+            "wheelbase": 2995
+          },
+          "seats": [
+            4,
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "phev"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Flying Spur",
+          "segment": "Full-size luxury sedan",
+          "body_type": "sedan",
+          "years_available": "2022-2026",
+          "generations": [
+            "3rd Gen facelift"
+          ],
+          "trims": [
+            "V8",
+            "W12",
+            "Speed"
+          ],
+          "engines": [
+            {
+              "name": "4.0L Twin-Turbo V8",
+              "displacement_cc": 3996,
+              "power_hp": 542,
+              "torque_nm": 770,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5316,
+            "width": 1976,
+            "height": 1487,
+            "wheelbase": 3194
+          },
+          "seats": [
+            4,
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "phev"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Rolls-Royce",
+      "country_origin": "United Kingdom",
+      "market_position": "Ultra-luxury, top-tier export to CIS/China",
+      "models": [
+        {
+          "model": "Cullinan",
+          "segment": "Full-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2021-2026",
+          "generations": [
+            "Series II"
+          ],
+          "trims": [
+            "Base",
+            "Black Badge"
+          ],
+          "engines": [
+            {
+              "name": "6.75L Twin-Turbo V12",
+              "displacement_cc": 6749,
+              "power_hp": 563,
+              "torque_nm": 850,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5341,
+            "width": 2164,
+            "height": 1835,
+            "wheelbase": 3295
+          },
+          "seats": [
+            4,
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Ghost",
+          "segment": "Full-size luxury sedan",
+          "body_type": "sedan",
+          "years_available": "2021-2026",
+          "generations": [
+            "II"
+          ],
+          "trims": [
+            "Base",
+            "Extended",
+            "Black Badge"
+          ],
+          "engines": [
+            {
+              "name": "6.75L Twin-Turbo V12",
+              "displacement_cc": 6749,
+              "power_hp": 571,
+              "torque_nm": 850,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5546,
+            "width": 1978,
+            "height": 1571,
+            "wheelbase": 3295
+          },
+          "seats": [
+            4,
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Suzuki",
+      "country_origin": "Japan",
+      "market_position": "Budget/compact export to Africa & South Asia",
+      "models": [
+        {
+          "model": "Vitara",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2021-2026",
+          "generations": [
+            "LY facelift"
+          ],
+          "trims": [
+            "GL",
+            "GLX"
+          ],
+          "engines": [
+            {
+              "name": "1.6L Petrol I4",
+              "displacement_cc": 1586,
+              "power_hp": 117,
+              "torque_nm": 156,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4175,
+            "width": 1775,
+            "height": 1610,
+            "wheelbase": 2500
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Jimny",
+          "segment": "Mini off-road SUV",
+          "body_type": "suv",
+          "years_available": "2021-2026",
+          "generations": [
+            "JB74"
+          ],
+          "trims": [
+            "GL",
+            "GLX"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Petrol I4",
+              "displacement_cc": 1462,
+              "power_hp": 102,
+              "torque_nm": 130,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "manual",
+            "automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 3645,
+            "width": 1645,
+            "height": 1730,
+            "wheelbase": 2250
+          },
+          "seats": [
+            4
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Swift",
+          "segment": "Subcompact hatchback",
+          "body_type": "hatchback",
+          "years_available": "2024-2026",
+          "generations": [
+            "4th Gen"
+          ],
+          "trims": [
+            "GL",
+            "GLX"
+          ],
+          "engines": [
+            {
+              "name": "1.2L Petrol I3",
+              "displacement_cc": 1197,
+              "power_hp": 82,
+              "torque_nm": 112,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 3860,
+            "width": 1695,
+            "height": 1500,
+            "wheelbase": 2450
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Isuzu",
+      "country_origin": "Japan",
+      "market_position": "Commercial pickup/truck export specialist",
+      "models": [
+        {
+          "model": "D-Max",
+          "segment": "Pickup",
+          "body_type": "pickup",
+          "years_available": "2021-2026",
+          "generations": [
+            "3rd Gen"
+          ],
+          "trims": [
+            "Single Cab",
+            "Double Cab",
+            "V-Cross"
+          ],
+          "engines": [
+            {
+              "name": "1.9L Turbo Diesel I4",
+              "displacement_cc": 1898,
+              "power_hp": 150,
+              "torque_nm": 350,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "manual",
+            "automatic"
+          ],
+          "drive_types": [
+            "4x2",
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 5265,
+            "width": 1870,
+            "height": 1800,
+            "wheelbase": 3125
+          },
+          "seats": [
+            2,
+            5
+          ],
+          "fuel_types": [
+            "diesel"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "N-Series Truck",
+          "segment": "Light commercial truck",
+          "body_type": "truck",
+          "years_available": "2020-2026",
+          "generations": [
+            "NPR/NQR"
+          ],
+          "trims": [
+            "Standard",
+            "Extended Cab"
+          ],
+          "engines": [
+            {
+              "name": "5.2L Diesel I4",
+              "displacement_cc": 5193,
+              "power_hp": 150,
+              "torque_nm": 419,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "manual"
+          ],
+          "drive_types": [
+            "rwd"
+          ],
+          "dimensions_mm": {
+            "length": 6985,
+            "width": 2120,
+            "height": 2310,
+            "wheelbase": 3815
+          },
+          "seats": [
+            3
+          ],
+          "fuel_types": [
+            "diesel"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "BYD",
+      "country_origin": "China",
+      "market_position": "Fast-growing EV export, CIS/Africa interest rising",
+      "models": [
+        {
+          "model": "Song Plus / Seal U",
+          "segment": "Compact SUV EV/PHEV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "Electric Single Motor",
+              "displacement_cc": 0,
+              "power_hp": 218,
+              "torque_nm": 320,
+              "fuel": "electric"
+            },
+            {
+              "name": "1.5L PHEV",
+              "displacement_cc": 1497,
+              "power_hp": 245,
+              "torque_nm": 380,
+              "fuel": "phev"
+            }
+          ],
+          "transmission_options": [
+            "single-speed",
+            "automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4775,
+            "width": 1890,
+            "height": 1670,
+            "wheelbase": 2765
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric",
+            "phev"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Han",
+          "segment": "Full-size sedan EV",
+          "body_type": "sedan",
+          "years_available": "2023-2026",
+          "generations": [
+            "2nd Gen"
+          ],
+          "trims": [
+            "EV",
+            "DM-i (Hybrid)"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 517,
+              "torque_nm": 700,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4980,
+            "width": 1910,
+            "height": 1495,
+            "wheelbase": 2920
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Atto 3",
+          "segment": "Compact SUV EV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Extended Range"
+          ],
+          "engines": [
+            {
+              "name": "Electric Single Motor",
+              "displacement_cc": 0,
+              "power_hp": 204,
+              "torque_nm": 310,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4455,
+            "width": 1875,
+            "height": 1615,
+            "wheelbase": 2720
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Tesla",
+      "country_origin": "USA",
+      "market_position": "EV early-mover, growing re-export demand (CIS, Africa)",
+      "models": [
+        {
+          "model": "Model Y",
+          "segment": "Compact SUV EV",
+          "body_type": "suv_crossover",
+          "years_available": "2023-2026",
+          "generations": [
+            "Refresh 'Juniper'"
+          ],
+          "trims": [
+            "RWD",
+            "Long Range",
+            "Performance"
+          ],
+          "engines": [
+            {
+              "name": "Electric Single Motor",
+              "displacement_cc": 0,
+              "power_hp": 299,
+              "torque_nm": 420,
+              "fuel": "electric"
+            },
+            {
+              "name": "Electric Dual Motor (Performance)",
+              "displacement_cc": 0,
+              "power_hp": 534,
+              "torque_nm": 660,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4750,
+            "width": 1921,
+            "height": 1624,
+            "wheelbase": 2890
+          },
+          "seats": [
+            5,
+            7
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Model 3",
+          "segment": "Compact sedan EV",
+          "body_type": "sedan",
+          "years_available": "2024-2026",
+          "generations": [
+            "Highland refresh"
+          ],
+          "trims": [
+            "RWD",
+            "Long Range",
+            "Performance"
+          ],
+          "engines": [
+            {
+              "name": "Electric Single Motor",
+              "displacement_cc": 0,
+              "power_hp": 283,
+              "torque_nm": 420,
+              "fuel": "electric"
+            },
+            {
+              "name": "Electric Dual Motor (Performance)",
+              "displacement_cc": 0,
+              "power_hp": 510,
+              "torque_nm": 660,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4720,
+            "width": 1933,
+            "height": 1441,
+            "wheelbase": 2875
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Jetour",
+      "country_origin": "China",
+      "parent_group": "Chery Group",
+      "market_position": "Bestselling Chinese brand in UAE 2024-2026 — SUV-only lineup",
+      "models": [
+        {
+          "model": "T2",
+          "segment": "Mid-size off-road SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Flagship",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 254,
+              "torque_nm": 390,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4810,
+            "width": 1930,
+            "height": 1800,
+            "wheelbase": 2725
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Dashing",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1498,
+              "power_hp": 156,
+              "torque_nm": 230,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt",
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4485,
+            "width": 1860,
+            "height": 1690,
+            "wheelbase": 2672
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "X70",
+          "segment": "7-seat SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "Plus facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Plus"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1498,
+              "power_hp": 156,
+              "torque_nm": 230,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4720,
+            "width": 1860,
+            "height": 1746,
+            "wheelbase": 2710
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "X90 Plus",
+          "segment": "Full-size 7-seat SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "Plus"
+          ],
+          "trims": [
+            "Standard",
+            "Plus"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 254,
+              "torque_nm": 390,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4805,
+            "width": 1900,
+            "height": 1748,
+            "wheelbase": 2800
+          },
+          "seats": [
+            6,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "G700",
+          "segment": "Plug-in hybrid family SUV",
+          "body_type": "suv",
+          "years_available": "2025-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo PHEV",
+              "displacement_cc": 1498,
+              "power_hp": 208,
+              "torque_nm": 325,
+              "fuel": "phev"
+            }
+          ],
+          "transmission_options": [
+            "automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4870,
+            "width": 1935,
+            "height": 1800,
+            "wheelbase": 2800
+          },
+          "seats": [
+            6
+          ],
+          "fuel_types": [
+            "phev"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Traveler",
+          "segment": "Off-road 7-seat SUV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Off-road"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 254,
+              "torque_nm": 390,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4985,
+            "width": 1935,
+            "height": 1900,
+            "wheelbase": 2850
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Geely",
+      "country_origin": "China",
+      "parent_group": "Geely Holding Group (owns Volvo, Polestar, Lotus, Zeekr)",
+      "market_position": "Sold via Union Motors UAE — Volvo-influenced safety/design",
+      "models": [
+        {
+          "model": "Coolray",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen facelift"
+          ],
+          "trims": [
+            "Comfort",
+            "Sport",
+            "Flagship"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I3",
+              "displacement_cc": 1477,
+              "power_hp": 177,
+              "torque_nm": 255,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4330,
+            "width": 1804,
+            "height": 1609,
+            "wheelbase": 2600
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Monjaro",
+          "segment": "Mid-size premium SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Comfort",
+            "Flagship"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 238,
+              "torque_nm": 385,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4770,
+            "width": 1897,
+            "height": 1689,
+            "wheelbase": 2845
+          },
+          "seats": [
+            5,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Emgrand",
+          "segment": "Compact sedan",
+          "body_type": "sedan",
+          "years_available": "2022-2026",
+          "generations": [
+            "4th Gen"
+          ],
+          "trims": [
+            "Comfort",
+            "Sport"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Petrol I4",
+              "displacement_cc": 1498,
+              "power_hp": 113,
+              "torque_nm": 146,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4670,
+            "width": 1800,
+            "height": 1480,
+            "wheelbase": 2650
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Starray",
+          "segment": "Coupe-SUV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Comfort",
+            "Sport"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I3",
+              "displacement_cc": 1477,
+              "power_hp": 177,
+              "torque_nm": 255,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4606,
+            "width": 1880,
+            "height": 1665,
+            "wheelbase": 2700
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Okavango",
+          "segment": "7-seat SUV",
+          "body_type": "suv",
+          "years_available": "2022-2025",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Comfort",
+            "Flagship"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I3",
+              "displacement_cc": 1477,
+              "power_hp": 177,
+              "torque_nm": 255,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4836,
+            "width": 1900,
+            "height": 1751,
+            "wheelbase": 2815
+          },
+          "seats": [
+            6,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Tugella",
+          "segment": "Coupe SUV",
+          "body_type": "suv",
+          "years_available": "2021-2025",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Sport"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 238,
+              "torque_nm": 350,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4647,
+            "width": 1888,
+            "height": 1656,
+            "wheelbase": 2700
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Galaxy E8",
+          "segment": "Full-size electric flagship sedan",
+          "body_type": "sedan",
+          "years_available": "2025-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Max"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 469,
+              "torque_nm": 575,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4945,
+            "width": 1901,
+            "height": 1469,
+            "wheelbase": 2845
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Zeekr",
+      "country_origin": "China",
+      "parent_group": "Geely Holding Group",
+      "market_position": "Premium EV brand, launched UAE via AW Rostamani 2024",
+      "models": [
+        {
+          "model": "001",
+          "segment": "Shooting brake EV",
+          "body_type": "sedan",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen facelift"
+          ],
+          "trims": [
+            "RWD",
+            "Performance AWD"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 544,
+              "torque_nm": 768,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4970,
+            "width": 1999,
+            "height": 1545,
+            "wheelbase": 3005
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "X",
+          "segment": "Compact SUV EV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "RWD",
+            "AWD"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 428,
+              "torque_nm": 543,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4432,
+            "width": 1836,
+            "height": 1572,
+            "wheelbase": 2750
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "7X",
+          "segment": "Mid-size SUV EV",
+          "body_type": "suv",
+          "years_available": "2025-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "RWD",
+            "AWD Performance"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 544,
+              "torque_nm": 690,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4825,
+            "width": 1930,
+            "height": 1650,
+            "wheelbase": 2925
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Chery",
+      "country_origin": "China",
+      "market_position": "Value SUV leader — up to 7-year warranty, +390% listing demand growth",
+      "models": [
+        {
+          "model": "Tiggo 4",
+          "segment": "Subcompact SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "2nd Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Petrol I4",
+              "displacement_cc": 1497,
+              "power_hp": 115,
+              "torque_nm": 141,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4330,
+            "width": 1825,
+            "height": 1665,
+            "wheelbase": 2555
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Tiggo 7 Pro",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "Pro"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury",
+            "Pro Max"
+          ],
+          "engines": [
+            {
+              "name": "1.6L Turbo I4",
+              "displacement_cc": 1598,
+              "power_hp": 197,
+              "torque_nm": 290,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4500,
+            "width": 1862,
+            "height": 1680,
+            "wheelbase": 2670
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Tiggo 8 Pro",
+          "segment": "Mid-size 7-seat SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "Pro Max"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury",
+            "Pro Max"
+          ],
+          "engines": [
+            {
+              "name": "1.6L Turbo I4",
+              "displacement_cc": 1598,
+              "power_hp": 197,
+              "torque_nm": 290,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4722,
+            "width": 1860,
+            "height": 1745,
+            "wheelbase": 2710
+          },
+          "seats": [
+            6,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Tiggo 9",
+          "segment": "Full-size premium SUV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 249,
+              "torque_nm": 390,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4820,
+            "width": 1934,
+            "height": 1695,
+            "wheelbase": 2820
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Arrizo 6",
+          "segment": "Compact sedan",
+          "body_type": "sedan",
+          "years_available": "2022-2025",
+          "generations": [
+            "1st Gen facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1497,
+              "power_hp": 156,
+              "torque_nm": 230,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4675,
+            "width": 1825,
+            "height": 1475,
+            "wheelbase": 2670
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Omoda C5",
+          "segment": "Youth-focused compact crossover",
+          "body_type": "suv_crossover",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "1.6L Turbo I4",
+              "displacement_cc": 1598,
+              "power_hp": 186,
+              "torque_nm": 275,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4400,
+            "width": 1830,
+            "height": 1588,
+            "wheelbase": 2630
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Exeed",
+      "country_origin": "China",
+      "parent_group": "Chery Group",
+      "market_position": "Premium SUV sub-brand, upmarket cabin focus",
+      "models": [
+        {
+          "model": "VX",
+          "segment": "Full-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 249,
+              "torque_nm": 390,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4870,
+            "width": 1945,
+            "height": 1770,
+            "wheelbase": 2800
+          },
+          "seats": [
+            6,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "LX",
+          "segment": "Compact luxury SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "1.6L Turbo I4",
+              "displacement_cc": 1598,
+              "power_hp": 197,
+              "torque_nm": 290,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4500,
+            "width": 1860,
+            "height": 1675,
+            "wheelbase": 2670
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "TXL",
+          "segment": "Mid-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2021-2025",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 249,
+              "torque_nm": 390,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4705,
+            "width": 1900,
+            "height": 1700,
+            "wheelbase": 2745
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Jaecoo",
+      "country_origin": "China",
+      "parent_group": "Chery Group",
+      "market_position": "SUV/off-road-inspired sub-brand, new to UAE 2024-2025",
+      "models": [
+        {
+          "model": "J7",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "1.6L Turbo I4",
+              "displacement_cc": 1598,
+              "power_hp": 186,
+              "torque_nm": 275,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4500,
+            "width": 1865,
+            "height": 1620,
+            "wheelbase": 2672
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "MG",
+      "country_origin": "China (British heritage brand, SAIC-owned)",
+      "market_position": "Widest dealer network among Chinese brands in UAE — best overall reliability ranking",
+      "models": [
+        {
+          "model": "MG5",
+          "segment": "Compact sedan",
+          "body_type": "sedan",
+          "years_available": "2023-2026",
+          "generations": [
+            "facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Comfort"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Petrol I4",
+              "displacement_cc": 1498,
+              "power_hp": 114,
+              "torque_nm": 150,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4675,
+            "width": 1818,
+            "height": 1463,
+            "wheelbase": 2675
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "RX8",
+          "segment": "Full-size 7-seat SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 224,
+              "torque_nm": 360,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "9-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4875,
+            "width": 1900,
+            "height": 1795,
+            "wheelbase": 2820
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "HS",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1498,
+              "power_hp": 168,
+              "torque_nm": 275,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4655,
+            "width": 1875,
+            "height": 1664,
+            "wheelbase": 2720
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "ZS EV",
+          "segment": "Compact SUV EV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Long Range"
+          ],
+          "engines": [
+            {
+              "name": "Electric Single Motor",
+              "displacement_cc": 0,
+              "power_hp": 174,
+              "torque_nm": 280,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4395,
+            "width": 1818,
+            "height": 1649,
+            "wheelbase": 2585
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Extender",
+          "segment": "Diesel pickup",
+          "body_type": "pickup",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo Diesel I4",
+              "displacement_cc": 1996,
+              "power_hp": 163,
+              "torque_nm": 375,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "6-speed automatic"
+          ],
+          "drive_types": [
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 5365,
+            "width": 1900,
+            "height": 1840,
+            "wheelbase": 3125
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "diesel"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Changan",
+      "country_origin": "China",
+      "market_position": "150+ year heritage automaker, rugged SUVs for desert conditions",
+      "models": [
+        {
+          "model": "CS75 Plus",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1498,
+              "power_hp": 181,
+              "torque_nm": 300,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4705,
+            "width": 1865,
+            "height": 1710,
+            "wheelbase": 2710
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "UNI-K",
+          "segment": "Premium mid-size SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Flagship"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 233,
+              "torque_nm": 380,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4865,
+            "width": 1931,
+            "height": 1660,
+            "wheelbase": 2890
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "CS95",
+          "segment": "Full-size 7-seat SUV",
+          "body_type": "suv",
+          "years_available": "2022-2025",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 233,
+              "torque_nm": 360,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4860,
+            "width": 1925,
+            "height": 1745,
+            "wheelbase": 2810
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Alsvin",
+          "segment": "Subcompact sedan",
+          "body_type": "sedan",
+          "years_available": "2023-2026",
+          "generations": [
+            "facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Comfort"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Petrol I4",
+              "displacement_cc": 1498,
+              "power_hp": 110,
+              "torque_nm": 145,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "5-speed manual",
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4385,
+            "width": 1740,
+            "height": 1505,
+            "wheelbase": 2570
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Eado",
+          "segment": "Compact sedan (budget)",
+          "body_type": "sedan",
+          "years_available": "2022-2025",
+          "generations": [
+            "facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Comfort"
+          ],
+          "engines": [
+            {
+              "name": "1.4L Turbo I4",
+              "displacement_cc": 1399,
+              "power_hp": 158,
+              "torque_nm": 258,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4675,
+            "width": 1820,
+            "height": 1480,
+            "wheelbase": 2700
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Deepal",
+      "country_origin": "China",
+      "parent_group": "Changan Automobile",
+      "market_position": "Changan's EV sub-brand, entering UAE 2025-2026",
+      "models": [
+        {
+          "model": "S07",
+          "segment": "Compact SUV EV/EREV",
+          "body_type": "suv",
+          "years_available": "2025-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Long Range"
+          ],
+          "engines": [
+            {
+              "name": "Electric Single Motor",
+              "displacement_cc": 0,
+              "power_hp": 218,
+              "torque_nm": 320,
+              "fuel": "electric"
+            },
+            {
+              "name": "Range-Extender Hybrid",
+              "displacement_cc": 1499,
+              "power_hp": 245,
+              "torque_nm": 380,
+              "fuel": "phev"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4750,
+            "width": 1931,
+            "height": 1660,
+            "wheelbase": 2900
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric",
+            "phev"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Avatr",
+      "country_origin": "China",
+      "parent_group": "Changan / Huawei / CATL joint venture",
+      "market_position": "Premium AI-driven EV, tech-savvy buyer appeal",
+      "models": [
+        {
+          "model": "12",
+          "segment": "Premium sedan EV",
+          "body_type": "sedan",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Performance"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 578,
+              "torque_nm": 650,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4880,
+            "width": 1960,
+            "height": 1440,
+            "wheelbase": 2960
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "11",
+          "segment": "Premium SUV EV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Performance"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 578,
+              "torque_nm": 650,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4880,
+            "width": 1970,
+            "height": 1601,
+            "wheelbase": 2975
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Haval",
+      "country_origin": "China",
+      "parent_group": "Great Wall Motors (GWM)",
+      "market_position": "SUV-only specialist, UAE dealer since 2016 (Al Naboodah Group)",
+      "models": [
+        {
+          "model": "H6",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "3rd Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1497,
+              "power_hp": 167,
+              "torque_nm": 285,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4653,
+            "width": 1886,
+            "height": 1730,
+            "wheelbase": 2738
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "hybrid"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Jolion",
+          "segment": "Subcompact SUV",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1497,
+              "power_hp": 150,
+              "torque_nm": 230,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt",
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4472,
+            "width": 1841,
+            "height": 1581,
+            "wheelbase": 2700
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "H9",
+          "segment": "Full-size off-road SUV",
+          "body_type": "suv",
+          "years_available": "2021-2025",
+          "generations": [
+            "2nd Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 224,
+              "torque_nm": 387,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4856,
+            "width": 1926,
+            "height": 1900,
+            "wheelbase": 2800
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Dargo",
+          "segment": "Coupe SUV",
+          "body_type": "suv",
+          "years_available": "2022-2025",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1497,
+              "power_hp": 167,
+              "torque_nm": 285,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "7-speed dct"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4605,
+            "width": 1890,
+            "height": 1660,
+            "wheelbase": 2700
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Tank",
+      "country_origin": "China",
+      "parent_group": "Great Wall Motors (GWM)",
+      "market_position": "Rugged off-road specialist — strong desert/4x4 appeal in GCC",
+      "models": [
+        {
+          "model": "300",
+          "segment": "Compact off-road SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Hybrid"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 224,
+              "torque_nm": 387,
+              "fuel": "petrol"
+            },
+            {
+              "name": "2.0L Turbo Hybrid",
+              "displacement_cc": 1998,
+              "power_hp": 322,
+              "torque_nm": 648,
+              "fuel": "phev"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4760,
+            "width": 1930,
+            "height": 1903,
+            "wheelbase": 2750
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol",
+            "phev"
+          ],
+          "export_popularity": "very_high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "500",
+          "segment": "Full-size off-road SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Hybrid Hi4-T"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Turbo V6",
+              "displacement_cc": 2998,
+              "power_hp": 354,
+              "torque_nm": 500,
+              "fuel": "petrol"
+            },
+            {
+              "name": "2.0L Turbo Hybrid (Hi4)",
+              "displacement_cc": 1998,
+              "power_hp": 408,
+              "torque_nm": 750,
+              "fuel": "phev"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 5078,
+            "width": 1934,
+            "height": 1905,
+            "wheelbase": 2850
+          },
+          "seats": [
+            5,
+            7
+          ],
+          "fuel_types": [
+            "petrol",
+            "phev"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "700",
+          "segment": "Premium full-size off-road SUV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Hi4-T"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Twin-Turbo V6 Hybrid",
+              "displacement_cc": 2998,
+              "power_hp": 469,
+              "torque_nm": 800,
+              "fuel": "phev"
+            }
+          ],
+          "transmission_options": [
+            "9-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 5181,
+            "width": 1990,
+            "height": 1928,
+            "wheelbase": 2982
+          },
+          "seats": [
+            5,
+            7
+          ],
+          "fuel_types": [
+            "phev"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "WEY",
+      "country_origin": "China",
+      "parent_group": "Great Wall Motors (GWM)",
+      "market_position": "Premium PHEV brand, smaller UAE presence",
+      "models": [
+        {
+          "model": "05",
+          "segment": "Premium PHEV SUV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo PHEV",
+              "displacement_cc": 1497,
+              "power_hp": 268,
+              "torque_nm": 530,
+              "fuel": "phev"
+            }
+          ],
+          "transmission_options": [
+            "automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4730,
+            "width": 1900,
+            "height": 1670,
+            "wheelbase": 2800
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "phev"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "BAIC",
+      "country_origin": "China",
+      "market_position": "Off-road SUV niche (BJ series) — strong desert capability",
+      "models": [
+        {
+          "model": "BJ40",
+          "segment": "Off-road SUV (boxy design)",
+          "body_type": "suv",
+          "years_available": "2022-2026",
+          "generations": [
+            "facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Off-road"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 224,
+              "torque_nm": 387,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 4605,
+            "width": 1900,
+            "height": 1900,
+            "wheelbase": 2750
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "BJ80",
+          "segment": "Full-size luxury off-road SUV",
+          "body_type": "suv",
+          "years_available": "2021-2025",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "3.0L Turbo I6",
+              "displacement_cc": 2998,
+              "power_hp": 268,
+              "torque_nm": 420,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4WD"
+          ],
+          "dimensions_mm": {
+            "length": 5085,
+            "width": 1985,
+            "height": 1985,
+            "wheelbase": 2920
+          },
+          "seats": [
+            5,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "GAC",
+      "country_origin": "China",
+      "market_position": "Fast-growing premium segment — strong fleet/luxury taxi adoption",
+      "models": [
+        {
+          "model": "GS8",
+          "segment": "Full-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "2nd Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 248,
+              "torque_nm": 400,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4870,
+            "width": 1930,
+            "height": 1755,
+            "wheelbase": 2920
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "GN8",
+          "segment": "Full-size luxury MPV",
+          "body_type": "van_passenger",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Executive"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 248,
+              "torque_nm": 400,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 5210,
+            "width": 1900,
+            "height": 1800,
+            "wheelbase": 3000
+          },
+          "seats": [
+            6,
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "high",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Empow",
+          "segment": "Mid-size SUV EV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Long Range"
+          ],
+          "engines": [
+            {
+              "name": "Electric Single Motor",
+              "displacement_cc": 0,
+              "power_hp": 204,
+              "torque_nm": 310,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4720,
+            "width": 1920,
+            "height": 1685,
+            "wheelbase": 2785
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Hongqi",
+      "country_origin": "China",
+      "parent_group": "FAW Group",
+      "market_position": "Chinese state luxury marque — top-tier prestige positioning (AED 200K-600K+)",
+      "models": [
+        {
+          "model": "H9",
+          "segment": "Full-size luxury sedan",
+          "body_type": "sedan",
+          "years_available": "2022-2026",
+          "generations": [
+            "1st Gen facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Flagship"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 252,
+              "torque_nm": 390,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5040,
+            "width": 1900,
+            "height": 1500,
+            "wheelbase": 3000
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "HS7",
+          "segment": "Full-size luxury SUV",
+          "body_type": "suv",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Flagship"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo I4",
+              "displacement_cc": 1998,
+              "power_hp": 252,
+              "torque_nm": 390,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5065,
+            "width": 1995,
+            "height": 1780,
+            "wheelbase": 2950
+          },
+          "seats": [
+            7
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Nio",
+      "country_origin": "China",
+      "market_position": "Premium EV maker, battery-swap tech — limited parts infrastructure in UAE",
+      "models": [
+        {
+          "model": "EL8",
+          "segment": "Full-size luxury SUV EV (7-seat)",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Performance"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 653,
+              "torque_nm": 850,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5099,
+            "width": 1995,
+            "height": 1750,
+            "wheelbase": 3070
+          },
+          "seats": [
+            6,
+            7
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "ET5",
+          "segment": "Mid-size sedan EV",
+          "body_type": "sedan",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Performance"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 489,
+              "torque_nm": 700,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4790,
+            "width": 1960,
+            "height": 1499,
+            "wheelbase": 2888
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "XPeng",
+      "country_origin": "China",
+      "market_position": "Tech-forward EV, smart-driving focus — early UAE entry stage",
+      "models": [
+        {
+          "model": "G6",
+          "segment": "Mid-size SUV EV (coupe)",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Performance"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 476,
+              "torque_nm": 660,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4753,
+            "width": 1920,
+            "height": 1650,
+            "wheelbase": 2890
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "P7",
+          "segment": "Sports sedan EV",
+          "body_type": "sedan",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen facelift"
+          ],
+          "trims": [
+            "Standard",
+            "Performance"
+          ],
+          "engines": [
+            {
+              "name": "Electric Dual Motor",
+              "displacement_cc": 0,
+              "power_hp": 462,
+              "torque_nm": 660,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "rwd",
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4880,
+            "width": 1896,
+            "height": 1450,
+            "wheelbase": 2998
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Denza",
+      "country_origin": "China",
+      "parent_group": "BYD Group (joint venture w/ Mercedes-Benz heritage)",
+      "market_position": "Luxury hybrid SUVs — German design language, long EV range",
+      "models": [
+        {
+          "model": "B5",
+          "segment": "Mid-size luxury hybrid SUV",
+          "body_type": "suv",
+          "years_available": "2025-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo PHEV",
+              "displacement_cc": 1497,
+              "power_hp": 245,
+              "torque_nm": 380,
+              "fuel": "phev"
+            }
+          ],
+          "transmission_options": [
+            "automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 4895,
+            "width": 1950,
+            "height": 1745,
+            "wheelbase": 2920
+          },
+          "seats": [
+            5,
+            7
+          ],
+          "fuel_types": [
+            "phev"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "B8",
+          "segment": "Full-size luxury hybrid SUV",
+          "body_type": "suv",
+          "years_available": "2025-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Premium"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo PHEV",
+              "displacement_cc": 1998,
+              "power_hp": 405,
+              "torque_nm": 700,
+              "fuel": "phev"
+            }
+          ],
+          "transmission_options": [
+            "automatic"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5050,
+            "width": 1995,
+            "height": 1820,
+            "wheelbase": 2982
+          },
+          "seats": [
+            6,
+            7
+          ],
+          "fuel_types": [
+            "phev"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "Yangwang",
+      "country_origin": "China",
+      "parent_group": "BYD Group",
+      "market_position": "Ultra-luxury off-road EV — competes with Rolls-Royce Cullinan segment",
+      "models": [
+        {
+          "model": "U8",
+          "segment": "Full-size luxury off-road SUV EV",
+          "body_type": "suv",
+          "years_available": "2024-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Off-Road"
+          ],
+          "engines": [
+            {
+              "name": "Electric Quad Motor",
+              "displacement_cc": 0,
+              "power_hp": 1100,
+              "torque_nm": 1280,
+              "fuel": "electric"
+            }
+          ],
+          "transmission_options": [
+            "single-speed"
+          ],
+          "drive_types": [
+            "awd"
+          ],
+          "dimensions_mm": {
+            "length": 5319,
+            "width": 2050,
+            "height": 1930,
+            "wheelbase": 3050
+          },
+          "seats": [
+            4,
+            5,
+            7
+          ],
+          "fuel_types": [
+            "electric"
+          ],
+          "export_popularity": "low",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "GWM Poer",
+      "country_origin": "China",
+      "parent_group": "Great Wall Motors (GWM)",
+      "market_position": "Pickup specialist — work + lifestyle dual purpose",
+      "models": [
+        {
+          "model": "Poer",
+          "segment": "Pickup",
+          "body_type": "pickup",
+          "years_available": "2023-2026",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "KingKong"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo Diesel I4",
+              "displacement_cc": 1996,
+              "power_hp": 184,
+              "torque_nm": 480,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "8-speed automatic"
+          ],
+          "drive_types": [
+            "4x2",
+            "4x4"
+          ],
+          "dimensions_mm": {
+            "length": 5410,
+            "width": 1934,
+            "height": 1886,
+            "wheelbase": 3230
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "diesel"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    },
+    {
+      "brand": "JAC",
+      "country_origin": "China",
+      "market_position": "Commercial vehicles + budget passenger segment",
+      "models": [
+        {
+          "model": "JS4",
+          "segment": "Compact SUV",
+          "body_type": "suv",
+          "years_available": "2022-2025",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Luxury"
+          ],
+          "engines": [
+            {
+              "name": "1.5L Turbo I4",
+              "displacement_cc": 1498,
+              "power_hp": 150,
+              "torque_nm": 230,
+              "fuel": "petrol"
+            }
+          ],
+          "transmission_options": [
+            "cvt"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 4410,
+            "width": 1840,
+            "height": 1660,
+            "wheelbase": 2630
+          },
+          "seats": [
+            5
+          ],
+          "fuel_types": [
+            "petrol"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        },
+        {
+          "model": "Sunray",
+          "segment": "Cargo/passenger van",
+          "body_type": "van_passenger",
+          "years_available": "2021-2025",
+          "generations": [
+            "1st Gen"
+          ],
+          "trims": [
+            "Standard",
+            "Long Wheelbase"
+          ],
+          "engines": [
+            {
+              "name": "2.0L Turbo Diesel I4",
+              "displacement_cc": 1995,
+              "power_hp": 150,
+              "torque_nm": 350,
+              "fuel": "diesel"
+            }
+          ],
+          "transmission_options": [
+            "manual"
+          ],
+          "drive_types": [
+            "fwd"
+          ],
+          "dimensions_mm": {
+            "length": 5995,
+            "width": 1980,
+            "height": 2475,
+            "wheelbase": 3800
+          },
+          "seats": [
+            9,
+            11,
+            16
+          ],
+          "fuel_types": [
+            "diesel"
+          ],
+          "export_popularity": "medium",
+          "gcc_spec_default": true
+        }
+      ]
+    }
+  ]
+}
